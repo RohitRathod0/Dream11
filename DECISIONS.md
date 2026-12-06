@@ -57,3 +57,17 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 28. **Fallback without AI output:** if a catch-up entry is missing, the sheet shows plain bullets built from the same context (`fallbackBullets`). A missing F4 entry hides the box, and a missing F6 entry shows "not available yet". The app works fully with no keys and no generated files.
 29. **Precompute is incremental.** Each entry stores a hash of its prompt. Re-running keeps entries whose hash matches and redoes the rest, so a rate-limited or interrupted run can be resumed, and a data or prompt change regenerates only what it affects (`--force` redoes everything). Calls are spaced 6.5 s apart (`PRECOMPUTE_DELAY_MS`) to stay under free-tier per-minute limits.
 30. **Rules output has three fields** (`wins`, `scoring`, `watch`) instead of one paragraph, matching the PRD's "what wins, how scoring works, one thing to watch for". The 80-word limit is checked on all three together.
+
+## Phase 5: Ask box
+
+31. **"No future leakage" is enforced on what is shown about each event, not by dropping events.** The PRD says "an event ending after `t` is absent from the context". The Ask context still lists live and upcoming events, so "what's India's next event?" can be answered, but with no result, outcome, result summary, end time or later snapshot. Non-India events not yet ended show no time at all, because their start equals their medal time. Tests check this every 15 minutes across the day, plus a fixture one minute before and after an event's end.
+32. **Server logic lives in `lib/askHandler.ts`** (not in the PRD's file list), with `app/api/ask/route.ts` as a one-line wrapper. Tests can then call the handler with a mocked fetch and a fresh rate limiter. Ask-specific pure code (request schema, context, suggested questions, messages) is in `lib/ask.ts`, which the client also imports.
+33. **Rate limit:** an in-memory sliding window, 5 requests/min per IP (`x-real-ip`, else the first `x-forwarded-for` entry). Every request counts, invalid ones included, and blocked requests don't extend the block. On Vercel each warm serverless instance keeps its own count, so the limit is per instance. That is enough to protect the free model tiers without adding a database, which the PRD rules out.
+34. **Timeouts:** each provider call times out after 8 s, and the whole request after 10 s (`Promise.race`). The client gives up after 12 s and shows the same friendly message.
+35. **Responses:** 200 `{ok: true, answer, asOf}`. Invalid input → 400, rate limited → 429 with `Retry-After`, providers failed or timed out → 503. Every failure body is `{ok: false, message, suggestions}` with a friendly message and 3 questions for the current moment. Raw errors are logged only on the server. Browsers log non-2xx responses to the console themselves ("Failed to load resource"); proper status codes were kept over a clean console on the failure path.
+36. **Prompt injection:** the fan's question is placed in the JSON data as `"question"`, and the system prompt says to treat it only as a question. Off-topic questions get a polite refusal.
+
+## Phase 6: Ship
+
+37. **Deploy is done by the user** in the Vercel dashboard (GitHub import). The CLI had no credentials on this machine. The README covers the Node version and env vars.
+38. **Submission note** is `NOTE.md` (200 words), following PRD §11.

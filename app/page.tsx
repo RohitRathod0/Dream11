@@ -61,7 +61,7 @@ export default function Home() {
       </div>
 
       {open === "catchup" && <CatchUpSheet t={t} onClose={() => setOpen(null)} />}
-      {open === "ask" && <AskBox onClose={() => setOpen(null)} />}
+      {open === "ask" && <AskBox t={t} onClose={() => setOpen(null)} />}
       {open && typeof open === "object" && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
     </div>
   );
