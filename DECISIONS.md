@@ -29,3 +29,11 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 10. **`lib/schema.ts` was written in Phase 1** because `validate-data.ts` needs the Zod schemas. It is covered by tests in Phase 2.
 
 11. **Toolchain:** Next.js 16.5 (create-next-app), Zod 4, Vitest 5, tsx. `@types/node` pinned to ^22 to satisfy Vitest's peer range.
+
+## Phase 2: Core logic
+
+12. **The replay clock `t` is epoch milliseconds.** All `lib/` functions take `t` and, for testability, optional data arguments that default to the real data.
+13. **An event is `done` from the instant `t >= endIST`.** Its result, `indiaOutcome` and `resultSummary` appear only then. Before that, `viewAt` and `eventsAt` return them as null or absent, and snapshots after `t` are filtered out. `eventsAt(t)` returns a redacted view of every event (upcoming ones included, for "Next up"). Phase 5 will build the Ask context from these views, so nothing after `t` can leak.
+14. **Medal table ranking:** gold → silver → bronze. Rows tied on all three share a rank and are listed by country name. `topWithIndia` appends India's row when it is outside the top n.
+15. **Rolldown native bindings as root `optionalDependencies`.** Vitest runs on rolldown, which is installed as a peer dependency of Vite. npm 11 leaves a peer's platform-specific optional packages out of the lockfile (npm/cli#4828), so Vitest failed with "Cannot find native binding" after any `npm install`. Regenerating the lockfile fixed it only until the next install. Declaring `@rolldown/binding-{win32-x64-msvc,linux-x64-gnu,darwin-arm64}` at 1.3.4 in `optionalDependencies` keeps them in the lockfile, which survives `npm install` and `npm ci`. **Bump these versions together with vitest/rolldown.** Next.js's own Linux binaries (SWC, lightningcss, Tailwind oxide) were already in the lockfile.
+16. **Node pinned to the current LTS, 26.14.0** (`.nvmrc`, `engines.node >=26.14.0`). The local machine still runs Node 22.19.0, which only produces an engine warning.

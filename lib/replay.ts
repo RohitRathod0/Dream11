@@ -1,0 +1,46 @@
+import { events as allEvents, type Event, type Snapshot } from "./schema";
+
+export type Status = "upcoming" | "live" | "done";
+
+// The replay clock is a plain epoch-ms number.
+export const toMs = (iso: string): number => new Date(iso).getTime();
+
+// An event is done from the moment it ends (its result becomes visible exactly at endIST).
+export function eventStatus(event: Event, t: number): Status {
+  if (t >= toMs(event.endIST)) return "done";
+  if (t >= toMs(event.startIST)) return "live";
+  return "upcoming";
+}
+
+export function latestSnapshot(event: Event, t: number): Snapshot | null {
+  let latest: Snapshot | null = null;
+  for (const s of event.snapshots) if (toMs(s.atIST) <= t) latest = s;
+  return latest;
+}
+
+// What is knowable about an event at time t: no result, outcome or result text before it ends,
+// and no snapshot from the future.
+export type EventView = Omit<Event, "result" | "indiaOutcome" | "resultSummary"> & {
+  status: Status;
+  result: Event["result"];
+  indiaOutcome: Event["indiaOutcome"];
+  resultSummary?: string;
+};
+
+export function viewAt(event: Event, t: number): EventView {
+  const status = eventStatus(event, t);
+  const done = status === "done";
+  const { result, indiaOutcome, resultSummary, ...rest } = event;
+  return {
+    ...rest,
+    status,
+    snapshots: event.snapshots.filter((s) => toMs(s.atIST) <= t),
+    result: done ? result : null,
+    indiaOutcome: done ? indiaOutcome : null,
+    ...(done && resultSummary ? { resultSummary } : {}),
+  };
+}
+
+export function eventsAt(t: number, events: Event[] = allEvents): EventView[] {
+  return events.map((e) => viewAt(e, t));
+}
