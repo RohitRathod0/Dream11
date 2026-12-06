@@ -29,6 +29,8 @@ for (const e of events) {
 
   const isIndia = e.indiaAthletes.length > 0;
   check(isIndia === (e.indiaOutcome !== null), `${e.id}: indiaOutcome must be set iff India competes`);
+  check(!isIndia || e.venue !== undefined, `${e.id}: India event without a venue`);
+  check(!e.playerOfMatch || isIndia, `${e.id}: playerOfMatch is only recorded for India events`);
   if (e.result) {
     for (const c of [e.result.gold, e.result.silver, ...e.result.bronze]) check(codes.has(c), `${e.id}: unknown code ${c}`);
     if (isIndia) {

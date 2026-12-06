@@ -41,11 +41,13 @@ export function askContext(t: number, events: Event[] = allEvents, start: Medal[
       status: v.status,
       // Non-India events are recorded only at their medal time, so their start would reveal the end.
       ...(india && { indiaAthletes: v.indiaAthletes, startsIST: hhmm(v.startIST) }),
+      ...(india && v.venue && { venue: `${v.venue.name}, ${v.venue.city}` }),
       ...(india && v.snapshots.length > 0 && { updates: v.snapshots.map((s) => ({ atIST: hhmm(s.atIST), summary: s.summary })) }),
       ...(v.status === "done" && {
         endedIST: hhmm(v.endIST),
         ...(v.result && { result: { gold: name(v.result.gold), silver: name(v.result.silver), bronze: v.result.bronze.map(name) } }),
         ...(india && { indiaOutcome: v.indiaOutcome, resultSummary: v.resultSummary }),
+        ...(v.playerOfMatch && { playerOfMatch: v.playerOfMatch.name }),
       }),
     };
   };

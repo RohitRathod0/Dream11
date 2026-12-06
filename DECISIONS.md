@@ -71,3 +71,10 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 
 37. **Deploy is done by the user** in the Vercel dashboard (GitHub import). The CLI had no credentials on this machine. The README covers the Node version and env vars.
 38. **Submission note** is `NOTE.md` (200 words), following PRD §11.
+
+## Phase 7: Match details
+
+39. **Tapping an India event opens a details sheet** (`components/MatchSheet.tsx`): venue and city, time, India's athletes, the updates so far, and once the event has ended the podium, India's outcome and the Player of the Match. It is re-derived from `viewAt(event, t)` on every tick, so it keeps updating while the replay plays.
+40. **Venues** (`event.venue`, all 18 India events): the venue for that sport on 3 Oct in the official Venue Opening Schedule (28 Sep), with the city from the official Guidebook's "Sports & Venues at a Glance". Volleyball had two venues; India's 5th–6th match vs Thailand is placed at Okazaki Chuo Sogo Park Gymnasium by the official match result PDF. The venue is known before an event starts, so it is never hidden.
+41. **Player of the Match** (`event.playerOfMatch`) is a result: `viewAt` hides it until the event ends. Only the cricket final has one (Abhishek Sharma, Free Press Journal). The hockey final has none: the FIH match page and the tournament awards report list no award for it, so none is shown. Individual events have no such award; their podium is the equivalent.
+42. **Ask** gets India events' venues, and the Player of the Match once an event is done.

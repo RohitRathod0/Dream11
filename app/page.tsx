@@ -3,16 +3,18 @@
 import { useEffect, useState } from "react";
 import AskBox from "@/components/AskBox";
 import CatchUpSheet from "@/components/CatchUpSheet";
+import MatchSheet from "@/components/MatchSheet";
 import MedalTable, { IndiaStrip } from "@/components/MedalTable";
 import NowNextFeed from "@/components/NowNextFeed";
 import ReplayBar, { type Speed } from "@/components/ReplayBar";
 import RulesSheet from "@/components/RulesSheet";
 import { indiaFeed } from "@/lib/feed";
 import { medalTableAt } from "@/lib/medals";
-import { REPLAY_END, REPLAY_START, advance } from "@/lib/replay";
+import { REPLAY_END, REPLAY_START, advance, viewAt } from "@/lib/replay";
+import { events } from "@/lib/schema";
 
 const TICK_MS = 250;
-type Open = null | "catchup" | "ask" | { rules: string };
+type Open = null | "catchup" | "ask" | { rules: string } | { match: string };
 
 export default function Home() {
   const [t, setT] = useState(REPLAY_START);
@@ -38,13 +40,15 @@ export default function Home() {
   // Every view below is a pure function of the data and t.
   const table = medalTableAt(t);
   const feed = indiaFeed(t);
+  // The open match is re-derived from t, so its details keep updating while the replay plays.
+  const matchEvent = open && typeof open === "object" && "match" in open ? events.find((e) => e.id === open.match) : undefined;
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-28">
       <ReplayBar t={t} playing={running} speed={speed} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
       <main>
         <IndiaStrip table={table} t={t} />
-        <NowNextFeed feed={feed} onRules={(sport) => setOpen({ rules: sport })} />
+        <NowNextFeed feed={feed} onRules={(sport) => setOpen({ rules: sport })} onOpen={(id) => setOpen({ match: id })} />
         <MedalTable table={table} t={t} />
         <p className="mx-4 mt-6 text-[11px] leading-relaxed text-white/40">
           Replay of India&apos;s final day at the 20th Asian Games, Aichi-Nagoya 2026. Results appear only once each event has ended in replay time.
@@ -62,7 +66,8 @@ export default function Home() {
 
       {open === "catchup" && <CatchUpSheet t={t} onClose={() => setOpen(null)} />}
       {open === "ask" && <AskBox t={t} onClose={() => setOpen(null)} />}
-      {open && typeof open === "object" && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
+      {open && typeof open === "object" && "rules" in open && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
+      {matchEvent && <MatchSheet view={viewAt(matchEvent, t)} onRules={(sport) => setOpen({ rules: sport })} onClose={() => setOpen(null)} />}
     </div>
   );
 }

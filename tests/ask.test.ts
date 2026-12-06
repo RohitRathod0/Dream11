@@ -45,13 +45,23 @@ describe("askContext: no future leakage", () => {
   });
 
   it("a fixture event one minute from ending is absent from results; one minute later it is there", () => {
-    const e = makeEvent({ id: "x", name: "Fixture final", indiaAthletes: ["A"], indiaOutcome: "gold", resultSummary: "SECRET RESULT" });
+    const e = makeEvent({
+      id: "x",
+      name: "Fixture final",
+      indiaAthletes: ["A"],
+      indiaOutcome: "gold",
+      resultSummary: "SECRET RESULT",
+      venue: { name: "Test Arena", city: "Nagoya", source: "https://example.com/v" },
+      playerOfMatch: { name: "SECRET STAR", reason: "Top score.", source: "https://example.com/p" },
+    });
     const before = askContext(ist("10:59"), [e]);
     expect(JSON.stringify(before)).not.toContain("SECRET RESULT");
+    expect(JSON.stringify(before)).not.toContain("SECRET STAR");
+    expect(before.events[0]).toMatchObject({ venue: "Test Arena, Nagoya" });
     expect(before.events[0]).toMatchObject({ status: "live" });
     expect(before.medalTable.find((r) => r.code === "IND")!.gold).toBe(medalTableAt(ist("10:59"), undefined, [e]).find((r) => r.code === "IND")!.gold);
     const after = askContext(ist("11:00"), [e]);
-    expect(after.events[0]).toMatchObject({ status: "done", indiaOutcome: "gold", resultSummary: "SECRET RESULT", endedIST: "11:00" });
+    expect(after.events[0]).toMatchObject({ status: "done", indiaOutcome: "gold", resultSummary: "SECRET RESULT", endedIST: "11:00", playerOfMatch: "SECRET STAR" });
   });
 
   it("non-India events that haven't ended show no time (their start equals their medal time)", () => {

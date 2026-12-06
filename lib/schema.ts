@@ -48,6 +48,15 @@ export const Snapshot = z.object({
 });
 export type Snapshot = z.infer<typeof Snapshot>;
 
+// Where an India event was held: the official venue name and its city.
+export const Venue = z.object({ name: z.string().min(1), city: z.string().min(1), source: Source });
+export type Venue = z.infer<typeof Venue>;
+
+// The official Player of the Match award. Only set where a source names one; it is a result,
+// so it stays hidden until the event has ended in replay time.
+export const PlayerOfMatch = z.object({ name: z.string().min(1), reason: z.string().min(1), source: Source });
+export type PlayerOfMatch = z.infer<typeof PlayerOfMatch>;
+
 export const Event = z.object({
   id: z.string().min(1),
   sport: z.string().min(1),
@@ -64,6 +73,8 @@ export const Event = z.object({
   result: Result.nullable(),
   indiaOutcome: z.enum(["gold", "silver", "bronze", "none"]).nullable(),
   resultSummary: z.string().optional(),
+  venue: Venue.optional(),
+  playerOfMatch: PlayerOfMatch.optional(),
   note: z.string().optional(),
   source: Source,
 });

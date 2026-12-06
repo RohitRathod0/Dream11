@@ -36,19 +36,20 @@ export function latestSnapshot(event: Event, t: number): Snapshot | null {
   return latest;
 }
 
-// What is knowable about an event at time t: no result, outcome or result text before it ends,
-// and no snapshot from the future.
-export type EventView = Omit<Event, "result" | "indiaOutcome" | "resultSummary"> & {
+// What is knowable about an event at time t: no result, outcome, result text or Player of the Match
+// before it ends, and no snapshot from the future.
+export type EventView = Omit<Event, "result" | "indiaOutcome" | "resultSummary" | "playerOfMatch"> & {
   status: Status;
   result: Event["result"];
   indiaOutcome: Event["indiaOutcome"];
   resultSummary?: string;
+  playerOfMatch?: Event["playerOfMatch"];
 };
 
 export function viewAt(event: Event, t: number): EventView {
   const status = eventStatus(event, t);
   const done = status === "done";
-  const { result, indiaOutcome, resultSummary, ...rest } = event;
+  const { result, indiaOutcome, resultSummary, playerOfMatch, ...rest } = event;
   return {
     ...rest,
     status,
@@ -56,6 +57,7 @@ export function viewAt(event: Event, t: number): EventView {
     result: done ? result : null,
     indiaOutcome: done ? indiaOutcome : null,
     ...(done && resultSummary ? { resultSummary } : {}),
+    ...(done && playerOfMatch ? { playerOfMatch } : {}),
   };
 }
 

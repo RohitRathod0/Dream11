@@ -69,7 +69,15 @@ describe("viewAt / eventsAt", () => {
     expect(v.result).toBeNull();
     expect(v.indiaOutcome).toBeNull();
     expect(v.resultSummary).toBeUndefined();
+    expect(v.playerOfMatch).toBeUndefined();
+    expect(v.venue?.name).toBe("Korogi Athletic Park"); // where it is played is known before it ends
     expect(v.snapshots.map((s) => s.atIST.slice(11, 16))).toEqual(["10:14", "10:44", "11:42"]);
+  });
+
+  it("shows Player of the Match only from the instant the event ends", () => {
+    const e = makeEvent({ playerOfMatch: { name: "A. Player", reason: "Top score.", source: "https://example.com/p" } });
+    expect(viewAt(e, ist("10:59")).playerOfMatch).toBeUndefined();
+    expect(viewAt(e, ist("11:00")).playerOfMatch?.name).toBe("A. Player");
   });
 
   it("mid-window: shows the result of an event that has ended", () => {
