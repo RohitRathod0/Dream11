@@ -674,6 +674,20 @@
       "from": "12:30",
       "to": "15:30"
     },
+    "3h@16:00": {
+      "bullets": [
+        "India won 2 gold medals in the window.",
+        "Cricket final, wrestling 57kg, taekwondo, golf, sailing, wrestling 74kg finished.",
+        "Hockey final: 11th minute penalty corner gave India 1-0 lead.",
+        "Hockey final: 14th minute equalised, 1-1.",
+        "Hockey final started at 15:40."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "0755a82816bb585a",
+      "from": "13:00",
+      "to": "16:00"
+    },
     "3h@16:30": {
       "bullets": [
         "India clinched gold in men’s cricket and men’s freestyle 57kg wrestling, and added a bronze in men’s freestyle 97kg wrestling.",
@@ -996,6 +1010,20 @@
       "from": "07:30",
       "to": "13:30"
     },
+    "6h@14:00": {
+      "bullets": [
+        "India won 2 gold, 1 silver, 1 bronze in this window.",
+        "Golf women's individual gold, women's team silver, archery men's recurve bronze, cricket men's final gold.",
+        "Golf men's team 6th, sailing girls 8th, taekwondo women's -57kg lost, taekwondo women's +67kg lost.",
+        "Wrestling: Antim Panghal beat Shugyla Omirbek 9-0, then pinned Esbosynova; Aman Sehrawat won 20-9 after 12-point comeback.",
+        "Wrestling women's freestyle 53kg started 08:08, men's freestyle 57kg 08:29, men's volleyball 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "8e2ca9ea609b5732",
+      "from": "08:00",
+      "to": "14:00"
+    },
     "6h@14:30": {
       "bullets": [
         "India secured gold in women’s golf and men’s cricket, silver in women’s golf team, and bronze in men’s archery.",
@@ -1008,6 +1036,20 @@
       "hash": "98fd89a768506ea0",
       "from": "08:30",
       "to": "14:30"
+    },
+    "6h@15:00": {
+      "bullets": [
+        "India won 2 gold, 1 silver, 1 bronze in this period.",
+        "Pranavi Urs won women's individual golf gold; India silver in women's team golf.",
+        "Neeraj Chauhan bronze in men's recurve archery; India cricket team gold over Pakistan.",
+        "Antim Panghal and Aman Sehrawat won wrestling matches; Antim pinned Esbosynova, Aman beat Aitanov.",
+        "Men's volleyball began at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "b2c394404bfcf748",
+      "from": "09:00",
+      "to": "15:00"
     },
     "6h@15:30": {
       "bullets": [
@@ -1033,6 +1075,18 @@
       "hash": "b1dd4a81bf8c79aa",
       "from": "10:00",
       "to": "16:00"
+    },
+    "6h@16:30": {
+      "bullets": [
+        "India won 2 golds and 2 bronzes in this window, bringing total to 20 gold, 26 silver, 37 bronze, rank 4.",
+        "Finished events: Archery bronze at 11:29, Cricket gold at 13:32, Wrestling 57kg gold at 15:12, Wrestling 97kg bronze at 16:22.",
+        "Hockey final started 15:40; India led 1-0 at 15:47, equalised 1-1 at 15:53. Women's freestyle 53kg semi-final at 16:02."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "ce224c48cb35bf65",
+      "from": "10:30",
+      "to": "16:30"
     },
     "6h@17:00": {
       "bullets": [
@@ -1060,6 +1114,18 @@
       "hash": "bd32ba607e288683",
       "from": "11:30",
       "to": "17:30"
+    },
+    "6h@18:00": {
+      "bullets": [
+        "India won 3 golds, 1 silver, 1 bronze, moving from rank 5 to 4.",
+        "Golds came from cricket final, wrestling 57kg, hockey final; silver from women's freestyle 53kg; bronze from men's freestyle 97kg.",
+        "Other events finished: taekwondo round of 16 losses, golf team 6th, sailing 8th, Manisha Bhanwala out in the 57kg quarter-finals, rugby sevens 6th."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "75044a5a841d86f4",
+      "from": "12:00",
+      "to": "18:00"
     },
     "6h@18:30": {
       "bullets": [
@@ -1271,6 +1337,20 @@
       "from": "05:00",
       "to": "11:30"
     },
+    "morning@12:00": {
+      "bullets": [
+        "India won gold in women's recurve archery and women's individual golf.",
+        "India secured silver in the women's team golf event.",
+        "India earned bronze in men's recurve archery.",
+        "India posted 211/6 in the cricket final, setting a target of 212 for Pakistan.",
+        "Indian wrestlers advanced in pre‑quarter and quarter‑finals, with Aman Sehrawat reaching the quarter‑final."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "bee9357637f18b03",
+      "from": "05:00",
+      "to": "12:00"
+    },
     "morning@12:30": {
       "bullets": [
         "India added two golds, one silver and one bronze, raising its total to 18 gold, 26 silver, 36 bronze and keeping rank 5.",
@@ -1284,6 +1364,20 @@
       "hash": "729dc7af0739e239",
       "from": "05:00",
       "to": "12:30"
+    },
+    "morning@13:00": {
+      "bullets": [
+        "India wins 2 gold medals, 1 silver and 1 bronze in archery and golf.",
+        "Gold in women's recurve archery at 07:35, first Indian woman to win individual recurve gold.",
+        "Gold in women's individual golf at 09:57, first Indian woman to win individual golf gold.",
+        "Silver in women's golf team at 09:58, India finished 14-under 546 behind China.",
+        "Bronze in men's recurve archery at 11:29, Neeraj Chauhan beat Dhiraj Bommadevara 6-4."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "b3d6327c55dd2aa0",
+      "from": "05:00",
+      "to": "13:00"
     },
     "morning@13:30": {
       "bullets": [
@@ -1382,6 +1476,19 @@
       "from": "05:00",
       "to": "16:30"
     },
+    "morning@17:00": {
+      "bullets": [
+        "India won 4 gold, 1 silver, 2 bronze in this window, moving from rank 5 to 4.",
+        "Gold from archery, golf, cricket, wrestling; silver from golf team; bronze from archery and wrestling.",
+        "Live updates: wrestling women's freestyle 53kg saw Antim Panghal progress to final; hockey men's final had India leading 1-0 then equalised 1-1.",
+        "Starts: rugby sevens women's, wrestling women's freestyle 57kg, wrestling women's freestyle 53kg, volleyball men's, hockey men's final."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "0888c6c1e913bcb2",
+      "from": "05:00",
+      "to": "17:00"
+    },
     "morning@17:30": {
       "bullets": [
         "India added 5 gold, 2 silver and 2 bronze medals, bringing its tally to 21 gold, 27 silver and 37 bronze, ranking fourth.",
@@ -1422,6 +1529,19 @@
       "hash": "9d2f6e79f16619bf",
       "from": "05:00",
       "to": "18:30"
+    },
+    "morning@19:00": {
+      "bullets": [
+        "India won 5 gold, 2 silver, 2 bronze in this window.",
+        "Gold medals: Archery women's recurve, Golf women's individual, Cricket men's final, Wrestling men's freestyle 57kg, Hockey men's final.",
+        "Silver medals: Golf women's team, Wrestling women's freestyle 53kg.",
+        "Other finished events: Taekwondo women's -57kg, Men's freestyle 74kg, Women's freestyle 57kg."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "hash": "25c4290dbaff7e09",
+      "from": "05:00",
+      "to": "19:00"
     }
   }
 }
