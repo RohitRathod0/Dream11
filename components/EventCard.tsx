@@ -44,7 +44,7 @@ export default function EventCard({ view, onRules }: Props) {
           {snapshot.summary}
         </p>
       )}
-      {live && view.featured && <WhatsNeeded />}
+      {live && view.featured && <WhatsNeeded view={view} />}
 
       {view.status === "done" && view.indiaOutcome && (
         <div className="mt-2 text-sm">

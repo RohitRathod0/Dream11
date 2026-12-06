@@ -4,6 +4,9 @@ import medalStartJson from "../data/medal_start.json";
 import medalFinalJson from "../data/medal_final.json";
 import eventsJson from "../data/events.json";
 import sportsJson from "../data/sports_rules.json";
+import whatsNeededJson from "../data/ai/whats_needed.json";
+import catchUpJson from "../data/ai/catch_up.json";
+import rulesJson from "../data/ai/rules.json";
 
 // One or more https URLs separated by " ; ".
 export const Source = z
@@ -91,8 +94,42 @@ export const MedalFinal = z.object({
   afterWindow: z.array(z.object({ name: z.string(), result: Result, source: Source })),
 });
 
+// ---------- Precomputed AI output (data/ai/*.json, written by scripts/precompute.ts) ----------
+
+const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+// Sentence ends: . ! ? followed by whitespace or the end (so "2.5" and "57kg" don't count).
+const sentences = (s: string) => (s.trim().match(/[.!?](?=\s|$)/g) ?? []).length || 1;
+
+// F4: ≤2 sentences on India's position and what it needs.
+export const WhatsNeededOut = z.object({
+  text: z.string().min(1).max(320).refine((s) => sentences(s) <= 2, "at most 2 sentences"),
+});
+// F5: ≤5 short bullet lines (the medal delta line is computed in code, not by the model).
+export const CatchUpOut = z.object({
+  bullets: z.array(z.string().min(1).max(160)).min(1).max(5),
+});
+// F6: what wins, how scoring works, one thing to watch, ≤80 words in total.
+export const RulesOut = z
+  .object({ wins: z.string().min(1), scoring: z.string().min(1), watch: z.string().min(1) })
+  .refine((r) => words(`${r.wins} ${r.scoring} ${r.watch}`) <= 80, "at most 80 words in total");
+
+const Generated = z.object({
+  provider: z.enum(["gemini", "groq", "none"]), // "none": written by code, no model call
+  model: z.string(),
+  hash: z.string(), // hash of the prompt input; a changed input means the entry is regenerated
+});
+
+export const WhatsNeededFile = z.object({ entries: z.record(z.string(), WhatsNeededOut.and(Generated)) });
+export const CatchUpFile = z.object({
+  entries: z.record(z.string(), CatchUpOut.and(Generated).and(z.object({ from: z.string(), to: z.string() }))),
+});
+export const RulesFile = z.object({ entries: z.record(z.string(), RulesOut.and(Generated)) });
+
 export const games: Games = Games.parse(gamesJson);
 export const medalStart: Medal[] = MedalStart.parse(medalStartJson).table;
 export const medalFinal = MedalFinal.parse(medalFinalJson);
 export const events: Event[] = z.array(Event).parse(eventsJson);
 export const sports: Sport[] = z.array(Sport).parse(sportsJson);
+export const aiWhatsNeeded = WhatsNeededFile.parse(whatsNeededJson).entries;
+export const aiCatchUp = CatchUpFile.parse(catchUpJson).entries;
+export const aiRules = RulesFile.parse(rulesJson).entries;

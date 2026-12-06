@@ -41,7 +41,7 @@ export default function Home() {
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-28">
-      <ReplayBar t={t} playing={running}speed={speed} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
+      <ReplayBar t={t} playing={running} speed={speed} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
       <main>
         <IndiaStrip table={table} t={t} />
         <NowNextFeed feed={feed} onRules={(sport) => setOpen({ rules: sport })} />
@@ -60,7 +60,7 @@ export default function Home() {
         </button>
       </div>
 
-      {open === "catchup" && <CatchUpSheet onClose={() => setOpen(null)} />}
+      {open === "catchup" && <CatchUpSheet t={t} onClose={() => setOpen(null)} />}
       {open === "ask" && <AskBox onClose={() => setOpen(null)} />}
       {open && typeof open === "object" && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
     </div>

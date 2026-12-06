@@ -1,18 +1,20 @@
 "use client";
 
 import { useState } from "react";
+import { AWAY_OPTIONS, bucketFor, catchUpContext, deltaLine, fallbackBullets, type AwayOption } from "@/lib/catchup";
+import { aiCatchUp } from "@/lib/schema";
 import Sheet from "./Sheet";
 
-export const AWAY_OPTIONS = [
-  { id: "1h", label: "Away 1h" },
-  { id: "3h", label: "Away 3h" },
-  { id: "6h", label: "Away 6h" },
-  { id: "morning", label: "Since morning" },
-] as const;
+// F5 "Catch me up". The summary covers the window up to the last 30-minute step at or before t,
+// so it never mentions anything after t. The delta line is computed from the same window.
+export default function CatchUpSheet({ t, onClose }: { t: number; onClose: () => void }) {
+  const [option, setOption] = useState<AwayOption>("1h");
+  const bucket = bucketFor(t, option);
+  const ctx = catchUpContext(bucket.from, bucket.to);
+  const entry = aiCatchUp[bucket.key];
+  const bullets = entry?.bullets ?? fallbackBullets(ctx);
+  const ai = entry && entry.provider !== "none";
 
-// F5 "Catch me up". Phase 3 placeholder: the precomputed summaries arrive in Phase 4.
-export default function CatchUpSheet({ onClose }: { onClose: () => void }) {
-  const [option, setOption] = useState<string>("1h");
   return (
     <Sheet title="Catch me up" onClose={onClose}>
       <div className="mb-3 flex flex-wrap gap-2" role="radiogroup" aria-label="How long were you away?">
@@ -28,12 +30,20 @@ export default function CatchUpSheet({ onClose }: { onClose: () => void }) {
           </button>
         ))}
       </div>
-      <div className="space-y-2" aria-busy="true">
-        {[11, 9, 10, 7].map((w, i) => (
-          <div key={i} className="h-3 animate-pulse rounded bg-white/10" style={{ width: `${w * 8}%` }} />
+      <p className="text-xs text-white/50">
+        India, {ctx.window.from}–{ctx.window.to} IST
+      </p>
+      <p className="mt-1 text-lg font-bold" aria-label="India medals in this window">
+        {deltaLine(ctx.delta)}
+      </p>
+      <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-white/85">
+        {bullets.map((b, i) => (
+          <li key={i}>{b}</li>
         ))}
-      </div>
-      <p className="mt-3 text-xs text-white/50">AI catch-up summary coming soon.</p>
+      </ul>
+      <p className="mt-4 text-[11px] text-white/40">
+        {ai ? "AI summary from the app's data." : "Summary from the app's data."} Updated every 30 replay minutes.
+      </p>
     </Sheet>
   );
 }

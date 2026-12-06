@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "eslint",
     "validate": "tsx scripts/validate-data.ts",
+    "precompute": "tsx scripts/precompute.ts",
     "test": "vitest run"
   },
   "dependencies": {

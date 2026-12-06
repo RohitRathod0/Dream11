@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "1h@05:00": {
+      "bullets": [
+        "Nothing new for India in this window."
+      ],
+      "provider": "none",
+      "model": "",
+      "hash": "bb233f29d1a22b8c",
+      "from": "05:00",
+      "to": "05:00"
+    },
+    "3h@05:00": {
+      "bullets": [
+        "Nothing new for India in this window."
+      ],
+      "provider": "none",
+      "model": "",
+      "hash": "bb233f29d1a22b8c",
+      "from": "05:00",
+      "to": "05:00"
+    },
+    "6h@05:00": {
+      "bullets": [
+        "Nothing new for India in this window."
+      ],
+      "provider": "none",
+      "model": "",
+      "hash": "bb233f29d1a22b8c",
+      "from": "05:00",
+      "to": "05:00"
+    },
+    "morning@05:00": {
+      "bullets": [
+        "Nothing new for India in this window."
+      ],
+      "provider": "none",
+      "model": "",
+      "hash": "bb233f29d1a22b8c",
+      "from": "05:00",
+      "to": "05:00"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+import { describe, expect, it } from "vitest";
+import { catchUpTask, rulesTask, whatsNeededTask } from "../lib/prompts";
+import { catchUpContext } from "../lib/catchup";
+import { events, sports } from "../lib/schema";
+import { toMs } from "../lib/replay";
+import { ist } from "./helpers";
+
+const featured = events.filter((e) => e.featured);
+
+describe("whatsNeededTask", () => {
+  it("passes only the snapshots up to i and never the result (every featured snapshot)", () => {
+    for (const e of featured) {
+      e.snapshots.forEach((snap, i) => {
+        const task = whatsNeededTask(e, i);
+        const text = task.prompt.user;
+        expect(task.input).toMatchObject({ event: e.name, updatesSoFar: expect.any(Array) });
+        expect((task.input as { updatesSoFar: unknown[] }).updatesSoFar).toHaveLength(i + 1);
+        for (const later of e.snapshots.slice(i + 1)) expect(text).not.toContain(later.summary);
+        if (e.resultSummary) expect(text).not.toContain(e.resultSummary);
+        expect(text).not.toMatch(/"(result|indiaOutcome|endIST|source)"/);
+        expect(toMs(snap.atIST)).toBeLessThan(toMs(e.endIST));
+      });
+    }
+  });
+
+  it("asks for JSON and forbids outside facts", () => {
+    const { prompt } = whatsNeededTask(featured[0], 0);
+    expect(prompt.system).toMatch(/ONLY the facts/);
+    expect(prompt.user).toMatch(/"text"/);
+  });
+
+  it("throws on a snapshot that does not exist", () => {
+    expect(() => whatsNeededTask(featured[0], 99)).toThrow();
+  });
+});
+
+describe("catchUpTask", () => {
+  it("passes the catch-up context and nothing else", () => {
+    const ctx = catchUpContext(ist("11:00"), ist("12:00"));
+    const task = catchUpTask(ctx);
+    expect(task.input).toBe(ctx);
+    expect(task.prompt.user).toContain(JSON.stringify(ctx, null, 2));
+    expect(task.prompt.user).toContain("from 11:00 to 12:00 IST");
+  });
+});
+
+describe("rulesTask", () => {
+  it("passes the sport name and today's event names only", () => {
+    const task = rulesTask("hockey", events);
+    expect(task.input).toEqual({ sport: "Hockey", eventsToday: [expect.stringMatching(/hockey/i)] });
+    expect(task.prompt.system).toMatch(/Do not mention any athletes/);
+  });
+
+  it("builds a task for every sport and rejects unknown ones", () => {
+    for (const s of sports) expect(() => rulesTask(s.id, events)).not.toThrow();
+    expect(() => rulesTask("quidditch", events)).toThrow();
+  });
+});
