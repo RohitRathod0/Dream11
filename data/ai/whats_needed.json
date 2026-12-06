@@ -1,3 +1,106 @@
 {
-  "entries": {}
+  "entries": {
+    "arc-m-recurve-ind:0": {
+      "text": "Dhiraj Bommadevara is in the semi‑final after his quarter‑final win. A victory in the semi‑final would secure at least a silver medal for India.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "863b1c599c36b572"
+    },
+    "arc-m-recurve-ind:1": {
+      "text": "India is currently in the all-Indian bronze‑medal match after both archers lost their semi‑finals. To earn a medal, they need to win the bronze‑medal match.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "149baf095ae35d1f"
+    },
+    "arc-w-recurve-ind:0": {
+      "text": "Kumkum Mohod is now in the semi‑finals, so a win there will secure at least a silver medal, while a loss would require winning the bronze‑medal match to get a medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "662f49999b3da624"
+    },
+    "arc-w-recurve-ind:1": {
+      "text": "India is in the final of the women's recurve individual after Kumkum Mohod beat Zhu Jingyi in the semi‑final. A victory in the final will secure gold, while a loss still guarantees a silver medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "186fb0b7c16b3cf8"
+    },
+    "ckt-m:0": {
+      "text": "India are 28/1 after three overs in the final, with Vaibhav Sooryavanshi out for 15. They need a big total and then to keep Pakistan below it to win gold.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "3cdacf1fdffbcc04"
+    },
+    "ckt-m:1": {
+      "text": "India are 81/2 after the powerplay, having lost Abhishek Sharma for 61. A strong finish and then keeping Pakistan below India's total wins gold.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "544aca011e82a517"
+    },
+    "ckt-m:2": {
+      "text": "India finished on 211/6, setting a target of 212 runs for Pakistan. To win the gold, India must keep Pakistan below that total.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4fd629bd933d9ef4"
+    },
+    "ckt-m:3": {
+      "text": "India posted 211/6, setting a target of 212, and Pakistan are 39/3 in the chase. India must bowl out Pakistan or keep them below 212 to win the gold.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "18b75b9488813215"
+    },
+    "ckt-m:4": {
+      "text": "India posted 211/6 in their 20‑over innings and Pakistan are still chasing the target. To win the gold, India must bowl out Pakistan or keep them under 212 runs.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "02a25252e3e93a3b"
+    },
+    "hoc-m:0": {
+      "text": "India lead Malaysia 1-0 in the final, so silver is already certain. Holding the lead, or adding to it, wins gold.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "1025907b0d775922"
+    },
+    "hoc-m:1": {
+      "text": "India is level at 1-1 with Malaysia. India must score again to win the final and claim the gold medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "1d8b59efb7dfa827"
+    },
+    "wre-m-fs57:0": {
+      "text": "Aman Sehrawat won his opening bout. Two more wins would put him in the final and guarantee at least a silver medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "8b2d331f68e0d80a"
+    },
+    "wre-m-fs57:1": {
+      "text": "Aman Sehrawat advanced to the semi‑finals after his quarter‑final victory. He must win his next match to guarantee at least a silver medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "de8adb4ba01684da"
+    },
+    "wre-m-fs57:2": {
+      "text": "Aman Sehrawat is in the final after winning his semi‑final, guaranteeing at least a silver medal. He now needs to defeat North Korea's Han Chong Song in the final to claim gold.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "e41f295d915e3f78"
+    },
+    "wre-w-53:0": {
+      "text": "Antim Panghal is through to the quarter-final after beating Shugyla Omirbek 9-0. Two more wins would put her in the final and guarantee at least a silver medal.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "60c3a4409ea6ece5"
+    },
+    "wre-w-53:1": {
+      "text": "Antim Panghal has reached the semi‑final after pinning her quarter‑final opponent. A win in the semi‑final will secure at least a silver medal for India.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "103725c210cd037c"
+    },
+    "wre-w-53:2": {
+      "text": "India is in the women's freestyle 53kg final after winning the semi‑final, guaranteeing at least a silver medal. To win gold, Antim Panghal must defeat Japan's Moe Kiyooka in the final.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "37c055a3070a4865"
+    }
+  }
 }

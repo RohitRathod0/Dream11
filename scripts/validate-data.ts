@@ -1,6 +1,6 @@
 // Parses everything in data/ with Zod and checks the numbers add up.
 // Run: npm run validate
-import { events, games, medalFinal, medalStart, sports, type Medal, type Result } from "../lib/schema";
+import { aiRules, aiWhatsNeeded, events, games, medalFinal, medalStart, sports, type Medal, type Result } from "../lib/schema";
 
 const errors: string[] = [];
 const check = (ok: boolean, msg: string) => {
@@ -41,6 +41,13 @@ for (const e of events) {
 }
 const featured = events.filter((e) => e.featured).length;
 check(featured >= 5 && featured <= 7, `expected 5-7 featured events, got ${featured}`);
+
+// --- precomputed AI text: every sport has a rules explainer, every featured update a "What's needed" line.
+// Without these the app shows "not available yet" (fill them with `npm run precompute`).
+for (const s of sports) check(s.id in aiRules, `rules explainer missing for ${s.id} (run npm run precompute)`);
+for (const e of events.filter((x) => x.featured)) {
+  e.snapshots.forEach((_, i) => check(`${e.id}:${i}` in aiWhatsNeeded, `whats_needed missing for ${e.id}:${i} (run npm run precompute)`));
+}
 
 // --- medal totals: start + window + after-window = final ---
 const add = (t: Map<string, Medal>, r: Result) => {

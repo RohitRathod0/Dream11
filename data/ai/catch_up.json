@@ -10,6 +10,371 @@
       "from": "05:00",
       "to": "05:00"
     },
+    "1h@05:30": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, sitting at rank 5.",
+        "No Indian medals were won between 05:00 and 05:30.",
+        "No Indian events concluded in this period.",
+        "No live updates for India were reported.",
+        "The women's recurve individual archery event began at 05:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c9266d5eb4bfc80e",
+      "from": "05:00",
+      "to": "05:30"
+    },
+    "1h@06:00": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, ranking fifth.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg Taekwondo competition began at 05:42.",
+        "The men's individual stroke play golf tournament kicked off at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f951e28db823413f",
+      "from": "05:00",
+      "to": "06:00"
+    },
+    "1h@06:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi-finals after beating world champion Kang Chaeyoung.",
+        "Taekwondo women's -57kg began at 05:42.",
+        "Golf men's individual stroke play began at 05:51.",
+        "Women's rugby sevens started at 06:20.",
+        "Taekwondo women's +67kg started at 06:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "bbd6f0378cb4a122",
+      "from": "05:30",
+      "to": "06:30"
+    },
+    "1h@07:00": {
+      "bullets": [
+        "India did not win any medals in this hour.",
+        "Kumkum Mohod advanced to the archery semi‑finals after a 6‑4 win.",
+        "Women's rugby sevens began at 06:20.",
+        "Women's +67 kg taekwondo started at 06:30.",
+        "India’s tally stands at 16 gold, 25 silver, 35 bronze, ranking fifth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "07d05e83e9f0a932",
+      "from": "06:00",
+      "to": "07:00"
+    },
+    "1h@07:30": {
+      "bullets": [
+        "Kumkum reached the archery final after a 6-2 semi‑final win, securing a 2028 Olympic quota for India.",
+        "The girls' dinghy sailing event began at 07:10.",
+        "Men's freestyle 74kg wrestling started at 07:23.",
+        "Men's freestyle 97kg wrestling started at 07:25.",
+        "India holds 16 gold, 25 silver and 35 bronze medals, ranked fifth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c4d560280fa7e9bb",
+      "from": "06:30",
+      "to": "07:30"
+    },
+    "1h@08:00": {
+      "bullets": [
+        "Kumkum Mohod clinched gold in women’s recurve individual archery.",
+        "India’s medal count is now 17 gold, 25 silver, 35 bronze, ranked fifth.",
+        "The archery final concluded at 07:35.",
+        "Girls’ dinghy sailing began at 07:10.",
+        "Men’s freestyle 74kg, 97kg and women’s freestyle 57kg wrestling started at 07:23, 07:25 and 07:53."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "2513d56fae88c015",
+      "from": "07:00",
+      "to": "08:00"
+    },
+    "1h@08:30": {
+      "bullets": [
+        "India secured a gold medal in women's recurve individual archery as Kumkum Mohod won at 07:35.",
+        "The women's freestyle 57kg wrestling bout began at 07:53.",
+        "Women's freestyle 53kg wrestling started at 08:08.",
+        "Men's freestyle 57kg wrestling kicked off at 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "bb10029098f1fb44",
+      "from": "07:30",
+      "to": "08:30"
+    },
+    "1h@09:00": {
+      "bullets": [
+        "India's medal count stays at 17 gold, 25 silver and 35 bronze, keeping the nation at rank 5.",
+        "No Indian events concluded during this hour.",
+        "The women's freestyle 53kg wrestling event began at 08:08.",
+        "The men's freestyle 57kg wrestling event started at 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "69f13e6e64dc41a2",
+      "from": "08:00",
+      "to": "09:00"
+    },
+    "1h@09:30": {
+      "bullets": [
+        "India's medal tally stays at 17 gold, 25 silver and 35 bronze, holding rank 5.",
+        "In women's freestyle 53kg wrestling, Antim Panghal beat Shugyla Omirbek 9-0 in the pre‑quarter‑final.",
+        "In men's freestyle 57kg wrestling, Aman Sehrawat rallied from 9-8 down to win 20-9 in the pre‑quarter‑final.",
+        "Archery men's recurve individual and men's volleyball events kicked off at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "baf9fec7b401c666",
+      "from": "08:30",
+      "to": "09:30"
+    },
+    "1h@10:00": {
+      "bullets": [
+        "India clinched gold in women's individual golf and silver in the women's team event.",
+        "Pranavi Urs won the individual title, while the team finished second behind China.",
+        "Antim Panghal beat her pre‑quarterfinal opponent and later pinned Sakibjamal Esbosynova in the quarter‑final.",
+        "Aman Sehrawat rallied from a deficit to win his pre‑quarterfinal and then defeated Nurdanat Aitanov by technical superiority.",
+        "Archery men's recurve individual and men's volleyball matches both started at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "ff473dce2c007d45",
+      "from": "09:00",
+      "to": "10:00"
+    },
+    "1h@10:30": {
+      "bullets": [
+        "Pranavi Urs clinched gold in women's individual golf, and the Indian team took silver in the women's team event.",
+        "In wrestling, Antim pinned her opponent in the 53kg quarter‑final at 09:43.",
+        "Aman won his 57kg freestyle quarter‑final by technical superiority at 09:44.",
+        "The men's cricket final began at 10:00, and India were 28/1 after 3 overs at 10:14.",
+        "At 10:30 Dhiraj Bommadevara won his archery quarter‑final, moving into the semi‑final."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "97adca5c4f03c029",
+      "from": "09:30",
+      "to": "10:30"
+    },
+    "1h@11:00": {
+      "bullets": [
+        "India holds 18 gold, 26 silver and 35 bronze medals, ranked fifth.",
+        "At 10:14, India were 28/1 in the third over of the men's cricket final against Pakistan.",
+        "At 10:30, Dhiraj Bommadevara beat Amirkhon Sadikov 6-2 to reach the archery semi‑final.",
+        "At 10:44, India were 81/2 after the powerplay as Abhishek Sharma was stumped for 61."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "1093cac684442d24",
+      "from": "10:00",
+      "to": "11:00"
+    },
+    "1h@11:30": {
+      "bullets": [
+        "India won a bronze medal in men's recurve individual archery.",
+        "Neeraj Chauhan beat Dhiraj Bommadevara 6-4 to claim the bronze at 11:29.",
+        "At 10:44, Abhishek Sharma was stumped for 61 off 28 balls after India reached 81/2.",
+        "India's medal tally stands at 18 gold, 26 silver and 36 bronze, ranking fifth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c686182406649285",
+      "from": "10:30",
+      "to": "11:30"
+    },
+    "1h@12:00": {
+      "bullets": [
+        "India secured a bronze medal in men’s recurve individual archery.",
+        "India finished their innings in the men’s cricket final on 211/6, setting Pakistan 212 to win.",
+        "India’s medal tally is 18 gold, 26 silver and 36 bronze, ranking fifth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "d853962064122860",
+      "from": "11:00",
+      "to": "12:00"
+    },
+    "1h@12:30": {
+      "bullets": [
+        "India did not win any medals in this period.",
+        "India posted 211/6 in the men's cricket final, scoring 74 runs in the last five overs.",
+        "At 12:26, Pakistan lost Maaz Sadaqat, slipping to 39/3 while chasing 212."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "0e1bd4b928b81c0c",
+      "from": "11:30",
+      "to": "12:30"
+    },
+    "1h@13:00": {
+      "bullets": [
+        "India holds 18 gold, 26 silver and 36 bronze medals, ranking fifth.",
+        "At 12:26, Pakistan lost a wicket and slipped to 39/3 while chasing 212 against India.",
+        "At 12:56, Hasan Nawaz hit a rapid fifty off 28 balls, keeping Pakistan's chase alive."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4b7f14563aae2cbe",
+      "from": "12:00",
+      "to": "13:00"
+    },
+    "1h@13:30": {
+      "bullets": [
+        "India stands at 18 gold, 26 silver and 36 bronze, ranked fifth.",
+        "Kashish Malik was eliminated in the women's -57kg Taekwondo round of 16 at 13:29.",
+        "Hasan Nawaz's rapid fifty kept Pakistan's chase alive in the men's cricket final at 12:56."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "3b6a052af911c2fd",
+      "from": "12:30",
+      "to": "13:30"
+    },
+    "1h@14:00": {
+      "bullets": [
+        "India clinched gold in the men's cricket final, beating Pakistan.",
+        "Kashish Malik was defeated 0-2 in the women's -57kg Taekwondo round of 16.",
+        "India's men's golf team finished sixth with a total of 542.",
+        "Mahi Verma placed eighth overall in the girls' ILCA 4 sailing event.",
+        "Jyoti Yadav lost 0-2 in the women's +67kg Taekwondo round of 16."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "3c4fc2d88bb4f0aa",
+      "from": "13:00",
+      "to": "14:00"
+    },
+    "1h@14:30": {
+      "bullets": [
+        "India clinched gold in the men's cricket final, boosting its tally to 19 gold medals.",
+        "The men's golf team placed sixth with a total of 18-under 542.",
+        "Mahi Verma secured eighth place in the girls' dinghy sailing event.",
+        "Jyoti Yadav lost in the round of 16 of women's +67kg taekwondo.",
+        "In men's individual stroke play, Ahlawat and Talwar tied for sixth and Sandhu tied 24th."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "83fbf9c68f6cceb4",
+      "from": "13:30",
+      "to": "14:30"
+    },
+    "1h@15:00": {
+      "bullets": [
+        "India holds 19 gold, 26 silver and 36 bronze medals, ranking fifth.",
+        "In men's individual stroke play, Veer Ahlawat and Saptak Talwar tied for sixth place at 9-under 271; Yuvraj Sandhu tied 24th.",
+        "Aman rallied from 2-6 down to defeat Aiaal Belolyubskii 14-8 in the 57kg semi‑final, reaching the final."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "1a867bb3ed0fcf8c",
+      "from": "14:00",
+      "to": "15:00"
+    },
+    "1h@15:30": {
+      "bullets": [
+        "India climbs to fourth place with 20 gold, 26 silver and 36 bronze medals.",
+        "Aman Sehrawat secured a gold in men's freestyle 57kg wrestling, beating Han Chong Song 11-7."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "3198768019fe9819",
+      "from": "14:30",
+      "to": "15:30"
+    },
+    "1h@16:00": {
+      "bullets": [
+        "Aman Sehrawat clinched gold in men's freestyle 57kg wrestling.",
+        "Sagar Jaglan lost the bronze bout in men's freestyle 74kg wrestling.",
+        "At 15:47, Harmanpreet Singh scored from a penalty corner to give India a 1‑0 lead.",
+        "At 15:53, Malaysia equalised, bringing the score to 1‑1.",
+        "The men's hockey final started at 15:40."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "6438b413e351e41d",
+      "from": "15:00",
+      "to": "16:00"
+    },
+    "1h@16:30": {
+      "bullets": [
+        "Deepak Punia won a bronze medal in men's freestyle 97kg wrestling.",
+        "Sagar Jaglan beat Olympic champion Razambek Zhamalov in repechage but lost the bronze bout.",
+        "In the men's hockey final, India led 1-0 after a penalty corner in the 11th minute.",
+        "Malaysia equalised at the 14th minute, bringing the score to 1-1.",
+        "The men's hockey final started at 15:40."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "ddc2efc41f7745d9",
+      "from": "15:30",
+      "to": "16:30"
+    },
+    "1h@17:00": {
+      "bullets": [
+        "Deepak Punia secured a bronze medal in men's freestyle 97kg wrestling.",
+        "India's medal tally is 20 gold, 26 silver and 37 bronze, placing the nation fourth overall.",
+        "The men's freestyle 97kg bronze match concluded at 16:22.",
+        "At 16:02, Antim won the women's freestyle 53kg semi‑final 6‑1."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "6e2448838d13a803",
+      "from": "16:00",
+      "to": "17:00"
+    },
+    "1h@17:30": {
+      "bullets": [
+        "India won gold in the men’s hockey final, beating Malaysia 5-1.",
+        "India earned silver in women’s freestyle 53kg wrestling as Antim Panghal finished runner‑up.",
+        "India’s women’s rugby sevens team finished sixth after beating Singapore and losing to Kazakhstan.",
+        "India’s medal tally at 17:30 is 21 gold, 27 silver, 37 bronze, ranking fourth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "a453e9342a91cdb0",
+      "from": "16:30",
+      "to": "17:30"
+    },
+    "1h@18:00": {
+      "bullets": [
+        "India won gold in men's hockey, beating Malaysia 5-1 to retain the title.",
+        "Antim Panghal secured a silver in women's freestyle 53kg wrestling after a 1-9 final loss.",
+        "The women's rugby sevens team finished sixth after beating Singapore and losing to Kazakhstan.",
+        "Manisha Bhanwala reached the wrestling quarter‑finals in the 57kg category but did not advance further.",
+        "India's medal tally is now 21 gold, 27 silver, 37 bronze, ranking fourth overall."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "a2c3859ef6f4b046",
+      "from": "17:00",
+      "to": "18:00"
+    },
+    "1h@18:30": {
+      "bullets": [
+        "India holds 21 gold, 27 silver, 37 bronze, ranked 4th.",
+        "Manisha Bhanwala won 8-0 then lost 0-3 in the quarter-finals, ending her campaign."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "27e2f1f35e5a675b",
+      "from": "17:30",
+      "to": "18:30"
+    },
+    "1h@19:00": {
+      "bullets": [
+        "India holds 21 gold, 27 silver and 37 bronze medals, ranking fourth.",
+        "India's men's volleyball team finished sixth after a five‑set loss to Thailand."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "02c32f38cc9f9006",
+      "from": "18:00",
+      "to": "19:00"
+    },
     "3h@05:00": {
       "bullets": [
         "Nothing new for India in this window."
@@ -19,6 +384,378 @@
       "hash": "bb233f29d1a22b8c",
       "from": "05:00",
       "to": "05:00"
+    },
+    "3h@05:30": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, sitting at rank 5.",
+        "No Indian medals were won between 05:00 and 05:30.",
+        "No Indian events concluded in this period.",
+        "No live updates for India were reported.",
+        "The women's recurve individual archery event began at 05:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c9266d5eb4bfc80e",
+      "from": "05:00",
+      "to": "05:30"
+    },
+    "3h@06:00": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, ranking fifth.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg Taekwondo competition began at 05:42.",
+        "The men's individual stroke play golf tournament kicked off at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f951e28db823413f",
+      "from": "05:00",
+      "to": "06:00"
+    },
+    "3h@06:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑finals after beating world champion Kang Chaeyoung.",
+        "Archery, Taekwondo (-57kg), Golf, Rugby sevens and Taekwondo (+67kg) events started between 05:30 and 06:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "738063cb77abe648",
+      "from": "05:00",
+      "to": "06:30"
+    },
+    "3h@07:00": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi-finals after beating world champion Kang Chaeyoung 6-4.",
+        "The women's recurve individual archery event began at 05:30.",
+        "The women's -57kg taekwondo competition started at 05:42.",
+        "The men's individual stroke play golf started at 05:51.",
+        "The women's rugby sevens match kicked off at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b8f718a9d4d1372f",
+      "from": "05:00",
+      "to": "07:00"
+    },
+    "3h@07:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑final, securing an LA 2028 quota for India.",
+        "Kumkum then won the semi‑final, booking a place in the final.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg taekwondo event started at 05:42.",
+        "The men's individual stroke‑play golf event started at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "92a52662fa4d262f",
+      "from": "05:00",
+      "to": "07:30"
+    },
+    "3h@08:00": {
+      "bullets": [
+        "Kumkum Mohod won gold in women's recurve archery, India's first individual recurve gold at the Asian Games.",
+        "Taekwondo women's -57kg started at 05:42, and men's golf at 05:51.",
+        "Women's rugby sevens began at 06:20, followed by Taekwondo women's +67kg at 06:30.",
+        "Girls' dinghy sailing started at 07:10, then men's freestyle 74kg wrestling at 07:23.",
+        "Men's freestyle 97kg and women's freestyle 57kg wrestling began at 07:25 and 07:53 respectively."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "584581ce79fd069c",
+      "from": "05:00",
+      "to": "08:00"
+    },
+    "3h@08:30": {
+      "bullets": [
+        "India won gold in women's recurve individual archery as Kumkum Mohod beat her opponent.",
+        "The archery final concluded at 07:35.",
+        "Taekwondo women's -57kg event started at 05:42.",
+        "Golf men's individual stroke play began at 05:51.",
+        "Wrestling events started from 07:23 onward, including men's 74kg, 97kg and women's 57kg and 53kg."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "8da7fc5004133065",
+      "from": "05:30",
+      "to": "08:30"
+    },
+    "3h@09:00": {
+      "bullets": [
+        "India won a gold medal in women's recurve archery as Kumkum Mohod beat Oh Yejin.",
+        "The archery gold was secured at 07:35.",
+        "Women's rugby sevens began at 06:20.",
+        "Women's +67kg taekwondo started at 06:30.",
+        "Girls' dinghy sailing started at 07:10."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "64c6d73850866590",
+      "from": "06:00",
+      "to": "09:00"
+    },
+    "3h@09:30": {
+      "bullets": [
+        "India holds 17 gold, 25 silver and 35 bronze medals, ranking fifth.",
+        "Kumkum Mohod won gold in women's recurve individual archery at 07:35.",
+        "Antim Panghal beat Kazakhstan 9‑0 in the women's freestyle 53kg pre‑quarter‑final at 09:11.",
+        "Aman Sehrawat rallied to defeat Japan 20‑9 in the men's freestyle 57kg pre‑quarter‑final at 09:20.",
+        "Wrestling events and the girls' dinghy sailing started between 07:10 and 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "11cad5f3acea701f",
+      "from": "06:30",
+      "to": "09:30"
+    },
+    "3h@10:00": {
+      "bullets": [
+        "India clinched gold in women’s recurve archery and women’s individual golf, and added a silver in women’s team golf.",
+        "Archery and golf finals concluded, delivering the medals.",
+        "Antim Panghal and Aman Sehrawat advanced through pre‑quarter and quarter‑finals in their wrestling categories.",
+        "Wrestling, sailing and volleyball events kicked off, including men’s freestyle 74kg and women’s 57kg."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "e4614c52845750ff",
+      "from": "07:00",
+      "to": "10:00"
+    },
+    "3h@10:30": {
+      "bullets": [
+        "India won gold in women’s recurve archery and women’s individual golf, plus silver in women’s team golf, raising its tally to 18‑26‑35 and staying fifth.",
+        "Kumkum Mohod clinched archery gold after a 10‑8 shoot‑off at 07:35.",
+        "Pranavi Urs secured individual golf gold at 09:57, with the team taking silver a minute later.",
+        "Wrestling saw Antim Panghal and Aman Sehrawat win pre‑quarter and quarter matches between 09:11 and 09:44.",
+        "The day began with wrestling events at 07:53, 08:08 and 08:29, and saw archery and cricket start at 09:30 and 10:00."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "6f068c9f82098c01",
+      "from": "07:30",
+      "to": "10:30"
+    },
+    "3h@11:00": {
+      "bullets": [
+        "India won gold in women's individual golf and silver in women's team golf.",
+        "Pranavi Urs secured the gold with a 15‑under 265 round, while the team finished second at 14‑under.",
+        "Wrestling started at 08:08 (women) and 08:29 (men), and Antim Panghal and Aman Sehrawat progressed to quarter‑finals with wins.",
+        "In the men's cricket final, India were 28/1 after three overs and later 81/2 at the end of the powerplay.",
+        "Archery quarter‑final had Dhiraj Bommadevara defeat Amirkhon Sadikov to move into the semi‑finals."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "cfb5ffac968d0a09",
+      "from": "08:00",
+      "to": "11:00"
+    },
+    "3h@11:30": {
+      "bullets": [
+        "India won gold in the women's individual golf stroke play.",
+        "India secured silver in the women's team golf event.",
+        "India earned bronze in the men's recurve archery competition.",
+        "Men's volleyball started at 09:30.",
+        "In the cricket final, India were 81/2 after the powerplay at 10:44."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "267ca1b9b28be7fa",
+      "from": "08:30",
+      "to": "11:30"
+    },
+    "3h@12:00": {
+      "bullets": [
+        "India won gold in women’s individual golf, silver in women’s team golf, and bronze in men’s recurve archery.",
+        "The golf gold and silver events ended by 09:58, and the archery bronze was decided at 11:29.",
+        "Antim Panghal and Aman Sehrawat won their pre‑quarter and quarter‑final matches.",
+        "India’s men’s cricket final against Pakistan began at 10:00, and India finished on 211/6 in 20 overs.",
+        "Men’s volleyball started at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "3157d30e820c7cbc",
+      "from": "09:00",
+      "to": "12:00"
+    },
+    "3h@12:30": {
+      "bullets": [
+        "India won gold in women's individual golf, silver in women's team golf, and bronze in men's recurve archery.",
+        "Pranavi Urs secured the golf individual gold at 09:57.",
+        "India’s women's golf team took silver at 09:58.",
+        "Neeraj Chauhan earned bronze in men's recurve archery at 11:29.",
+        "The cricket final started at 10:00, with India finishing 211/6 by 11:42."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "a4587215ab589c40",
+      "from": "09:30",
+      "to": "12:30"
+    },
+    "3h@13:00": {
+      "bullets": [
+        "India won a bronze medal in the men's recurve individual archery event.",
+        "India began their innings, reaching 28/1 in the third over.",
+        "At the powerplay end, India were 81/2 with Abhishek Sharma scoring 61.",
+        "India posted 211/6 in 20 overs, Tilak Varma unbeaten 51.",
+        "Pakistan were 39/3 at 12:26, then a rapid fifty kept the chase alive."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "6b2587c5661548fe",
+      "from": "10:00",
+      "to": "13:00"
+    },
+    "3h@13:30": {
+      "bullets": [
+        "India won a bronze medal in men's recurve archery.",
+        "Kashish Malik was knocked out in the women's -57kg taekwondo round of 16.",
+        "At 10:44, Abhishek Sharma hit 61 off 28 balls as India reached 81/2.",
+        "At 11:42, India finished on 211/6 in 20 overs, leaving Pakistan needing 212.",
+        "At 12:56, Hasan Nawaz's quick fifty kept Pakistan's chase alive."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f7183dc355911012",
+      "from": "10:30",
+      "to": "13:30"
+    },
+    "3h@14:00": {
+      "bullets": [
+        "India clinched gold in the men’s cricket final, beating Pakistan by 19 runs.",
+        "Neeraj Chauhan earned bronze in men’s recurve archery, defeating teammate Dhiraj Bommadevara.",
+        "India finished sixth in the men’s team golf event.",
+        "Mahi Verma placed eighth overall in the girls’ dinghy sailing competition.",
+        "Kashish Malik and Jyoti Yadav were eliminated in the round of 16 in their taekwondo categories."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4ca49477b010c989",
+      "from": "11:00",
+      "to": "14:00"
+    },
+    "3h@14:30": {
+      "bullets": [
+        "India clinched gold in the men’s cricket final, beating Pakistan by 19 runs.",
+        "India’s men’s golf team placed sixth with a total of 542.",
+        "Mahi Verma finished eighth overall in the girls’ dinghy sailing event.",
+        "Veer Ahlawat and Saptak Talwar tied for sixth place in men’s individual golf.",
+        "Kashish Malik and Jyoti Yadav both lost in the round of 16 in taekwondo."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "31c52e7d3846b85d",
+      "from": "11:30",
+      "to": "14:30"
+    },
+    "3h@15:00": {
+      "bullets": [
+        "India clinched gold in the men's cricket final, beating Pakistan by 19 runs.",
+        "India's men's golf team finished sixth with a total of 18-under 542.",
+        "In sailing, Mahi Verma placed eighth overall in the girls' dinghy event.",
+        "In taekwondo, Kashish Malik and Jyoti Yadav both lost in the round of 16.",
+        "Wrestler Aman won his semi‑final, overturning a 2‑6 deficit to reach the final."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "46bdde97346338ca",
+      "from": "12:00",
+      "to": "15:00"
+    },
+    "3h@15:30": {
+      "bullets": [
+        "India won gold in the men's cricket final, beating Pakistan by 19 runs.",
+        "Aman Sehrawat secured gold in men's freestyle 57kg wrestling, defeating Han Chong Song.",
+        "India's men's golf team finished sixth with a total of 542.",
+        "Mahi Verma placed eighth overall in the girls' dinghy sailing event.",
+        "Veer Ahlawat and Saptak Talwar tied for sixth in men's individual stroke play."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "60b2f0f502bf55d0",
+      "from": "12:30",
+      "to": "15:30"
+    },
+    "3h@16:30": {
+      "bullets": [
+        "India clinched gold in men’s cricket and men’s freestyle 57kg wrestling, and added a bronze in men’s freestyle 97kg wrestling.",
+        "India finished 6th in men’s team golf, tied 6th in individual, placed 8th in girls’ dinghy sailing, and missed medals in taekwondo and 74kg wrestling.",
+        "In the men’s hockey final, India led 1‑0 at 11 minutes, then drew 1‑1 at 14 minutes.",
+        "The men’s hockey final began at 15:40.",
+        "India’s tally reached 20 gold, 26 silver, 37 bronze, ranking fourth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4b3fb92010d75eac",
+      "from": "13:30",
+      "to": "16:30"
+    },
+    "3h@17:00": {
+      "bullets": [
+        "India added a gold in men's freestyle 57kg and a bronze in men's freestyle 97kg, moving to rank 4.",
+        "Aman Sehrawat clinched gold, Deepak Punia took bronze, while Sagar Jaglan missed a bronze medal.",
+        "The men's hockey final started at 15:40, and India led 1‑0 after a penalty corner.",
+        "Malaysia equalised at 1‑1 by the 14th minute, keeping the match level.",
+        "Antim reached the women's 53kg final after a 6‑1 semi‑final victory."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "a06b4925d12987c7",
+      "from": "14:00",
+      "to": "17:00"
+    },
+    "3h@17:30": {
+      "bullets": [
+        "India won gold in men’s freestyle 57kg wrestling and men’s hockey, raising its tally to 21 gold, 27 silver, 37 bronze, rank 4.",
+        "Antim Panghal secured silver in women’s freestyle 53kg wrestling.",
+        "Deepak Punia earned bronze in men’s freestyle 97kg wrestling.",
+        "India finished sixth in women’s rugby sevens after a 5th‑place loss to Kazakhstan.",
+        "Sagar Jaglan won his repechage bout but missed a bronze in men’s freestyle 74kg wrestling."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "169135261a05a49d",
+      "from": "14:30",
+      "to": "17:30"
+    },
+    "3h@18:00": {
+      "bullets": [
+        "India added two gold, one silver and one bronze, raising its tally to 21 gold, 27 silver, 37 bronze and moving to rank 4.",
+        "Aman Sehrawat won gold in men's freestyle 57kg wrestling.",
+        "India's men's hockey team defended the title with a 5-1 win over Malaysia.",
+        "Antim Panghal earned silver in women's freestyle 53kg wrestling.",
+        "Deepak Punia secured bronze in men's freestyle 97kg wrestling."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c92834a49a09538f",
+      "from": "15:00",
+      "to": "18:00"
+    },
+    "3h@18:30": {
+      "bullets": [
+        "India won gold in men's hockey, beating Malaysia 5-1 to defend the title.",
+        "Antim Panghal secured silver in women's freestyle 53kg after losing the final to Japan.",
+        "Deepak Punia earned bronze in men's freestyle 97kg by winning the bronze match.",
+        "Sagar Jaglan fell in repechage, India women's rugby sevens finished sixth, and Manisha Bhanwala exited in the quarter‑finals."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "016e64e7146cd008",
+      "from": "15:30",
+      "to": "18:30"
+    },
+    "3h@19:00": {
+      "bullets": [
+        "India won gold in men's hockey, beating Malaysia 5-1.",
+        "Antim Panghal secured silver in women's freestyle 53kg wrestling.",
+        "Deepak Punia earned bronze in men's freestyle 97kg wrestling.",
+        "India’s women’s rugby sevens finished sixth after a loss to Kazakhstan.",
+        "India’s men’s volleyball team placed sixth following a five‑set loss to Thailand."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "01f54e68e309ebbd",
+      "from": "16:00",
+      "to": "19:00"
     },
     "6h@05:00": {
       "bullets": [
@@ -30,6 +767,325 @@
       "from": "05:00",
       "to": "05:00"
     },
+    "6h@05:30": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, sitting at rank 5.",
+        "No Indian medals were won between 05:00 and 05:30.",
+        "No Indian events concluded in this period.",
+        "No live updates for India were reported.",
+        "The women's recurve individual archery event began at 05:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c9266d5eb4bfc80e",
+      "from": "05:00",
+      "to": "05:30"
+    },
+    "6h@06:00": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, ranking fifth.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg Taekwondo competition began at 05:42.",
+        "The men's individual stroke play golf tournament kicked off at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f951e28db823413f",
+      "from": "05:00",
+      "to": "06:00"
+    },
+    "6h@06:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑finals after beating world champion Kang Chaeyoung.",
+        "Archery, Taekwondo (-57kg), Golf, Rugby sevens and Taekwondo (+67kg) events started between 05:30 and 06:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "738063cb77abe648",
+      "from": "05:00",
+      "to": "06:30"
+    },
+    "6h@07:00": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi-finals after beating world champion Kang Chaeyoung 6-4.",
+        "The women's recurve individual archery event began at 05:30.",
+        "The women's -57kg taekwondo competition started at 05:42.",
+        "The men's individual stroke play golf started at 05:51.",
+        "The women's rugby sevens match kicked off at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b8f718a9d4d1372f",
+      "from": "05:00",
+      "to": "07:00"
+    },
+    "6h@07:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑final, securing an LA 2028 quota for India.",
+        "Kumkum then won the semi‑final, booking a place in the final.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg taekwondo event started at 05:42.",
+        "The men's individual stroke‑play golf event started at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "92a52662fa4d262f",
+      "from": "05:00",
+      "to": "07:30"
+    },
+    "6h@08:00": {
+      "bullets": [
+        "Kumkum Mohod won gold in women's recurve archery, India's first individual recurve gold at the Asian Games.",
+        "Taekwondo women's -57kg started at 05:42, and men's golf at 05:51.",
+        "Women's rugby sevens began at 06:20, followed by Taekwondo women's +67kg at 06:30.",
+        "Girls' dinghy sailing started at 07:10, then men's freestyle 74kg wrestling at 07:23.",
+        "Men's freestyle 97kg and women's freestyle 57kg wrestling began at 07:25 and 07:53 respectively."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "584581ce79fd069c",
+      "from": "05:00",
+      "to": "08:00"
+    },
+    "6h@08:30": {
+      "bullets": [
+        "India secured a gold medal in women's recurve individual archery.",
+        "Kumkum Mohod clinched the gold at 07:35.",
+        "Started events: women's -57kg taekwondo, men's golf, women's rugby sevens, women's +67kg taekwondo, girls' dinghy sailing, and multiple wrestling bouts."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "56273ba4cdcbcf66",
+      "from": "05:00",
+      "to": "08:30"
+    },
+    "6h@09:00": {
+      "bullets": [
+        "India added a gold medal as Kumkum Mohod won the women's recurve individual archery title.",
+        "The archery final concluded at 07:35 with India’s gold.",
+        "Taekwondo women's -57kg began at 05:42.",
+        "Golf men's individual stroke play kicked off at 05:51.",
+        "Wrestling events across several weight classes started between 07:23 and 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "558eb76b466c0d95",
+      "from": "05:00",
+      "to": "09:00"
+    },
+    "6h@09:30": {
+      "bullets": [
+        "India claimed a gold medal as Kumkum Mohod won the women's recurve individual archery final.",
+        "The archery gold was secured at 07:35 after a shoot‑off victory.",
+        "In wrestling, Antim Panghal won her pre‑quarter‑final 53 kg bout at 09:11 and Aman Sehrawat won the 57 kg bout at 09:20.",
+        "Events that began include women's -57 kg Taekwondo at 05:42, men's golf at 05:51, and women's rugby sevens at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "7d18e7de5017a5ba",
+      "from": "05:00",
+      "to": "09:30"
+    },
+    "6h@10:00": {
+      "bullets": [
+        "India won two golds (Archery women's recurve and Golf women's individual) and a silver (Golf women's team) by 10 am.",
+        "Kumkum Mohod clinched Archery gold at 07:35, and Pranavi Urs secured Golf individual gold at 09:57, with the team taking silver at 09:58.",
+        "Wrestlers Antim Panghal and Aman Sehrawat advanced through pre‑quarter and quarter‑finals with dominant wins between 09:11 and 09:44.",
+        "Taekwondo women's events began at 05:42 and 06:30, and Golf men's individual started at 05:51.",
+        "Rugby sevens, sailing, and several wrestling categories kicked off between 06:20 and 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9eee1daf6f40a367",
+      "from": "05:00",
+      "to": "10:00"
+    },
+    "6h@10:30": {
+      "bullets": [
+        "India won two golds (archery women's recurve and golf women's individual) and a silver (golf women's team).",
+        "Kumkum Mohod clinched archery gold at 07:35, beating South Korea in a shoot‑off.",
+        "Pranavi Urs secured golf individual gold at 09:57, finishing 15‑under 265.",
+        "India took golf team silver at 09:58, finishing 14‑under behind China.",
+        "India were 28/1 at 10:14, batting first in the cricket final against Pakistan."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "944836027ad6b6a2",
+      "from": "05:00",
+      "to": "10:30"
+    },
+    "6h@11:00": {
+      "bullets": [
+        "India clinched gold in women's recurve archery and women's individual golf, plus a silver in women's team golf.",
+        "Kumkum Mohod won the women's recurve archery gold after a shoot‑off victory.",
+        "Pranavi Urs secured women's individual golf gold with a 15‑under 265 score.",
+        "The Indian women's golf team took silver, finishing at 14‑under 546 behind China.",
+        "India began the cricket final against Pakistan, reaching 28/1 in the third over."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b218e9985a413d29",
+      "from": "05:00",
+      "to": "11:00"
+    },
+    "6h@11:30": {
+      "bullets": [
+        "India clinched gold in women's recurve archery and women's individual golf.",
+        "India secured silver in the women's team golf event.",
+        "India earned bronze in men's recurve archery.",
+        "Wrestlers Antim Panghal and Aman Sehrawat won their pre‑quarter and quarter‑final matches."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "ce623ad14ce9b8c4",
+      "from": "05:30",
+      "to": "11:30"
+    },
+    "6h@12:00": {
+      "bullets": [
+        "India secured two golds, one silver and one bronze between 06:00 and 12:00.",
+        "Golds came in women's archery recurve and women's golf, with silver in women's golf team and bronze in men's archery recurve.",
+        "Archery and golf events finished, delivering all four medals for India.",
+        "Wrestlers Antim Panghal and Aman Sehrawat won their pre‑quarter and quarter‑final matches.",
+        "India began the men’s cricket final at 10:00 and posted 211/6, setting Pakistan 212 to win."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "042bfa3b6df550d5",
+      "from": "06:00",
+      "to": "12:00"
+    },
+    "6h@12:30": {
+      "bullets": [
+        "India won gold in women’s recurve archery and women’s individual golf, silver in women’s team golf, and bronze in men’s recurve archery.",
+        "India reached 211/6 in the men’s cricket final, needing 212 to win.",
+        "Antim Panghal moved into the women’s 53kg wrestling quarter‑finals, while Aman Sehrawat advanced in the men’s 57kg category.",
+        "Sailing girls’ dinghy and several wrestling categories began early in the window."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "2baf8c84490e6702",
+      "from": "06:30",
+      "to": "12:30"
+    },
+    "6h@13:00": {
+      "bullets": [
+        "India won gold in women's recurve archery and women's individual golf, silver in women's team golf, and bronze in men's recurve archery.",
+        "India posted 211/6 in the men's cricket final, setting a target of 212 for Pakistan.",
+        "Aman Sehrawat advanced to the quarter‑finals after a 20‑9 win over Japan's Yamato Ogawa.",
+        "Antim Panghal reached the quarter‑finals, defeating Kazakhstan's Shugyla Omirbek 9‑0 in the pre‑quarter.",
+        "Sailing girls' dinghy, men's and women's freestyle wrestling events began in the morning."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "8045c3bd2753b38a",
+      "from": "07:00",
+      "to": "13:00"
+    },
+    "6h@13:30": {
+      "bullets": [
+        "India won gold in women's recurve archery and women's individual golf, plus silver in women's team golf and bronze in men's recurve archery.",
+        "Kashish Malik was eliminated in the round of 16 of women's 57kg taekwondo.",
+        "Antim Panghal advanced to the quarter‑finals in women's 53kg wrestling, while Aman Sehrawat reached the quarter‑finals in men's 57kg.",
+        "India posted 211/6 in the T20 final against Pakistan, setting a target of 212.",
+        "Wrestling events began at 07:53, 08:08 and 08:29, with men's volleyball starting at 09:30 and the cricket final at 10:00."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9b92516d89e129b9",
+      "from": "07:30",
+      "to": "13:30"
+    },
+    "6h@14:30": {
+      "bullets": [
+        "India secured gold in women’s golf and men’s cricket, silver in women’s golf team, and bronze in men’s archery.",
+        "India’s men’s golf team placed sixth, sailor Mahi Verma finished eighth, and both women’s taekwondo entries exited in the round of 16.",
+        "Wrestlers Antim Panghal and Aman Sehrawat advanced past pre‑quarter and quarter‑finals with dominant wins.",
+        "Men’s volleyball competition began at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "98fd89a768506ea0",
+      "from": "08:30",
+      "to": "14:30"
+    },
+    "6h@15:30": {
+      "bullets": [
+        "India won three golds (women's golf, men's cricket, men's wrestling), a silver in women's team golf, and a bronze in men's archery.",
+        "India placed sixth in men's team golf and men's individual stroke play, and eighth in girls' sailing.",
+        "At 09:43, Antim led 8‑0 and pinned Sakibjamal Esbosynova in the women's freestyle 53kg quarter‑final.",
+        "India's tally reached 20 gold, 26 silver, 36 bronze, ranking fourth."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "e6dd2da41cd51584",
+      "from": "09:30",
+      "to": "15:30"
+    },
+    "6h@16:00": {
+      "bullets": [
+        "India won gold in men’s cricket and men’s freestyle 57kg wrestling, and bronze in men’s recurve archery.",
+        "India finished 6th in men’s team golf, 8th in girls’ dinghy sailing, and saw early exits in women’s taekwondo and men’s 74kg wrestling.",
+        "India’s men’s hockey final began at 15:40, with a 1‑0 lead at 11 minutes, then levelled 1‑1 by 14 minutes."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b1dd4a81bf8c79aa",
+      "from": "10:00",
+      "to": "16:00"
+    },
+    "6h@17:00": {
+      "bullets": [
+        "India won gold in men's cricket and men's freestyle 57kg wrestling, and bronze in archery and men's freestyle 97kg wrestling.",
+        "India placed 6th in men's team golf, 8th in girls' dinghy sailing, and tied 6th in men's individual golf.",
+        "In the men's hockey final, India led 1‑0 at 15:47 before Malaysia equalised 1‑1 at 15:53.",
+        "Antim advanced to the women's freestyle 53kg final after a 6‑1 semi‑final win at 16:02."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4c98d8545f10b1a5",
+      "from": "11:00",
+      "to": "17:00"
+    },
+    "6h@17:30": {
+      "bullets": [
+        "India won gold in cricket, men's hockey and men's freestyle 57kg wrestling.",
+        "Silver came from women's freestyle 53kg wrestling.",
+        "Bronze was secured in men's freestyle 97kg wrestling.",
+        "India ends the window with 21 gold, 27 silver, 37 bronze and rank fourth.",
+        "Other finishes: 6th in men's team golf, 8th in girls' dinghy sailing, 6th in women's rugby sevens."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "bd32ba607e288683",
+      "from": "11:30",
+      "to": "17:30"
+    },
+    "6h@18:30": {
+      "bullets": [
+        "India clinched gold in men's cricket, men's hockey and men's freestyle 57kg wrestling.",
+        "Antim Panghal secured a silver in women's freestyle 53kg wrestling.",
+        "Deepak Punia earned bronze in men's freestyle 97kg wrestling.",
+        "India's men's golf team finished sixth overall.",
+        "Mahi Verma placed eighth in girls' dinghy sailing."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "a2bb96c14a8398ad",
+      "from": "12:30",
+      "to": "18:30"
+    },
+    "6h@19:00": {
+      "bullets": [
+        "India won gold in cricket, men's hockey, and men's freestyle 57kg wrestling, plus silver in women's freestyle 53kg and bronze in men's freestyle 97kg.",
+        "India finished 6th in men's golf team, 8th in girls' dinghy sailing, 6th in women's rugby, and 6th in men's volleyball."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "36952ea01bbcbd32",
+      "from": "13:00",
+      "to": "19:00"
+    },
     "morning@05:00": {
       "bullets": [
         "Nothing new for India in this window."
@@ -39,6 +1095,333 @@
       "hash": "bb233f29d1a22b8c",
       "from": "05:00",
       "to": "05:00"
+    },
+    "morning@05:30": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, sitting at rank 5.",
+        "No Indian medals were won between 05:00 and 05:30.",
+        "No Indian events concluded in this period.",
+        "No live updates for India were reported.",
+        "The women's recurve individual archery event began at 05:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c9266d5eb4bfc80e",
+      "from": "05:00",
+      "to": "05:30"
+    },
+    "morning@06:00": {
+      "bullets": [
+        "India holds 16 gold, 25 silver and 35 bronze medals, ranking fifth.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg Taekwondo competition began at 05:42.",
+        "The men's individual stroke play golf tournament kicked off at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f951e28db823413f",
+      "from": "05:00",
+      "to": "06:00"
+    },
+    "morning@06:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑finals after beating world champion Kang Chaeyoung.",
+        "Archery, Taekwondo (-57kg), Golf, Rugby sevens and Taekwondo (+67kg) events started between 05:30 and 06:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "738063cb77abe648",
+      "from": "05:00",
+      "to": "06:30"
+    },
+    "morning@07:00": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi-finals after beating world champion Kang Chaeyoung 6-4.",
+        "The women's recurve individual archery event began at 05:30.",
+        "The women's -57kg taekwondo competition started at 05:42.",
+        "The men's individual stroke play golf started at 05:51.",
+        "The women's rugby sevens match kicked off at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b8f718a9d4d1372f",
+      "from": "05:00",
+      "to": "07:00"
+    },
+    "morning@07:30": {
+      "bullets": [
+        "Kumkum Mohod reached the archery semi‑final, securing an LA 2028 quota for India.",
+        "Kumkum then won the semi‑final, booking a place in the final.",
+        "The women's recurve individual archery event started at 05:30.",
+        "The women's -57kg taekwondo event started at 05:42.",
+        "The men's individual stroke‑play golf event started at 05:51."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "92a52662fa4d262f",
+      "from": "05:00",
+      "to": "07:30"
+    },
+    "morning@08:00": {
+      "bullets": [
+        "Kumkum Mohod won gold in women's recurve archery, India's first individual recurve gold at the Asian Games.",
+        "Taekwondo women's -57kg started at 05:42, and men's golf at 05:51.",
+        "Women's rugby sevens began at 06:20, followed by Taekwondo women's +67kg at 06:30.",
+        "Girls' dinghy sailing started at 07:10, then men's freestyle 74kg wrestling at 07:23.",
+        "Men's freestyle 97kg and women's freestyle 57kg wrestling began at 07:25 and 07:53 respectively."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "584581ce79fd069c",
+      "from": "05:00",
+      "to": "08:00"
+    },
+    "morning@08:30": {
+      "bullets": [
+        "India secured a gold medal in women's recurve individual archery.",
+        "Kumkum Mohod clinched the gold at 07:35.",
+        "Started events: women's -57kg taekwondo, men's golf, women's rugby sevens, women's +67kg taekwondo, girls' dinghy sailing, and multiple wrestling bouts."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "56273ba4cdcbcf66",
+      "from": "05:00",
+      "to": "08:30"
+    },
+    "morning@09:00": {
+      "bullets": [
+        "India added a gold medal as Kumkum Mohod won the women's recurve individual archery title.",
+        "The archery final concluded at 07:35 with India’s gold.",
+        "Taekwondo women's -57kg began at 05:42.",
+        "Golf men's individual stroke play kicked off at 05:51.",
+        "Wrestling events across several weight classes started between 07:23 and 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "558eb76b466c0d95",
+      "from": "05:00",
+      "to": "09:00"
+    },
+    "morning@09:30": {
+      "bullets": [
+        "India claimed a gold medal as Kumkum Mohod won the women's recurve individual archery final.",
+        "The archery gold was secured at 07:35 after a shoot‑off victory.",
+        "In wrestling, Antim Panghal won her pre‑quarter‑final 53 kg bout at 09:11 and Aman Sehrawat won the 57 kg bout at 09:20.",
+        "Events that began include women's -57 kg Taekwondo at 05:42, men's golf at 05:51, and women's rugby sevens at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "7d18e7de5017a5ba",
+      "from": "05:00",
+      "to": "09:30"
+    },
+    "morning@10:00": {
+      "bullets": [
+        "India won two golds (Archery women's recurve and Golf women's individual) and a silver (Golf women's team) by 10 am.",
+        "Kumkum Mohod clinched Archery gold at 07:35, and Pranavi Urs secured Golf individual gold at 09:57, with the team taking silver at 09:58.",
+        "Wrestlers Antim Panghal and Aman Sehrawat advanced through pre‑quarter and quarter‑finals with dominant wins between 09:11 and 09:44.",
+        "Taekwondo women's events began at 05:42 and 06:30, and Golf men's individual started at 05:51.",
+        "Rugby sevens, sailing, and several wrestling categories kicked off between 06:20 and 08:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9eee1daf6f40a367",
+      "from": "05:00",
+      "to": "10:00"
+    },
+    "morning@10:30": {
+      "bullets": [
+        "India won two golds (archery women's recurve and golf women's individual) and a silver (golf women's team).",
+        "Kumkum Mohod clinched archery gold at 07:35, beating South Korea in a shoot‑off.",
+        "Pranavi Urs secured golf individual gold at 09:57, finishing 15‑under 265.",
+        "India took golf team silver at 09:58, finishing 14‑under behind China.",
+        "India were 28/1 at 10:14, batting first in the cricket final against Pakistan."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "944836027ad6b6a2",
+      "from": "05:00",
+      "to": "10:30"
+    },
+    "morning@11:00": {
+      "bullets": [
+        "India clinched gold in women's recurve archery and women's individual golf, plus a silver in women's team golf.",
+        "Kumkum Mohod won the women's recurve archery gold after a shoot‑off victory.",
+        "Pranavi Urs secured women's individual golf gold with a 15‑under 265 score.",
+        "The Indian women's golf team took silver, finishing at 14‑under 546 behind China.",
+        "India began the cricket final against Pakistan, reaching 28/1 in the third over."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b218e9985a413d29",
+      "from": "05:00",
+      "to": "11:00"
+    },
+    "morning@11:30": {
+      "bullets": [
+        "India secured two golds, one silver and one bronze between 05:00 and 11:30.",
+        "Kumkum Mohod won archery women's recurve gold at 07:35.",
+        "Pranavi Urs claimed women's individual golf gold at 09:57.",
+        "India earned silver in women's team golf at 09:58.",
+        "Neeraj Chauhan secured bronze in men's recurve archery at 11:29."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "91ad83e0715d900e",
+      "from": "05:00",
+      "to": "11:30"
+    },
+    "morning@12:30": {
+      "bullets": [
+        "India added two golds, one silver and one bronze, raising its total to 18 gold, 26 silver, 36 bronze and keeping rank 5.",
+        "Kumkum Mohod won gold in women’s recurve archery.",
+        "Pranavi Urs secured gold in women’s individual golf.",
+        "India earned silver in women’s team golf and bronze in men’s recurve archery.",
+        "India finished their innings in the cricket final on 211/6, leaving Pakistan to chase 212."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "729dc7af0739e239",
+      "from": "05:00",
+      "to": "12:30"
+    },
+    "morning@13:30": {
+      "bullets": [
+        "India clinched two golds (women’s recurve archery and women’s individual golf), a silver in women’s team golf and a bronze in men’s recurve archery.",
+        "In the cricket final, India posted 211/6 in 20 overs, with Tilak Varma’s 51* off 22 balls.",
+        "Wrestlers Antim Panghal and Aman Sehrawat advanced, winning pre‑quarter and quarter‑finals in their weight categories.",
+        "Pakistan’s chase stayed alive as Hasan Nawaz’s rapid fifty kept the match tense.",
+        "New events began, including men’s golf stroke play at 05:51 and women’s rugby sevens at 06:20."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "24a7b7947e7b2124",
+      "from": "05:00",
+      "to": "13:30"
+    },
+    "morning@14:00": {
+      "bullets": [
+        "India secured three golds (archery, women's golf, cricket), one silver (women's golf team) and one bronze (men's archery).",
+        "India's men's cricket beat Pakistan for gold, while the men's golf team finished sixth and sailor Mahi Verma placed eighth.",
+        "Wrestling updates: Antim Panghal posted a 9‑0 win in the pre‑quarter‑final, and Aman Sehrawat turned a deficit into a 20‑9 victory.",
+        "Early starts included men's individual golf at 05:51, women's rugby sevens at 06:20, and several wrestling categories from 07:23 onward."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "e851d35ac9e8a704",
+      "from": "05:00",
+      "to": "14:00"
+    },
+    "morning@14:30": {
+      "bullets": [
+        "India clinched three golds, one silver and one bronze in the window, covering archery, golf and cricket events.",
+        "India beat Pakistan in the cricket final for gold and Pranavi Urs secured women’s golf individual gold.",
+        "Kumkum Mohod won women’s archery recurve gold, the team earned silver in women’s golf, and Neeraj Chauhan took archery bronze.",
+        "Antim Panghal and Aman Sehrawt posted dominant wins in wrestling pre‑quarters and quarters.",
+        "Women’s rugby sevens kicked off at 06:20, with several wrestling categories starting from 07:23."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "2ef735e1ef13249a",
+      "from": "05:00",
+      "to": "14:30"
+    },
+    "morning@15:00": {
+      "bullets": [
+        "India added three golds, one silver and one bronze, raising its total to 19 gold, 26 silver, 36 bronze and staying fifth.",
+        "Golds came in women's recurve archery, women's individual golf and men's cricket, with a silver in women's team golf and bronze in men's recurve archery.",
+        "India placed sixth in men's golf team, eighth in girls' dinghy sailing, and saw two taekwondo defeats in the round of 16.",
+        "Wrestling saw Antim Panghal and Aman Sehrawat win pre‑quarter and quarter matches, with Aman reaching the semi‑final at 14:44.",
+        "Events that began include women's rugby sevens at 06:20 and multiple wrestling categories from 07:23 onward."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "5a9cab0b4175ec56",
+      "from": "05:00",
+      "to": "15:00"
+    },
+    "morning@15:30": {
+      "bullets": [
+        "India added four golds, one silver and one bronze, winning in archery, golf, cricket and wrestling.",
+        "India beat Pakistan 211/6 to claim cricket gold.",
+        "Kumkum Mohod secured women's recurve archery gold after a 10‑8 shoot‑off.",
+        "Pranavi Urs won women's individual golf gold with a 15‑under 265.",
+        "Neeraj Chauhan earned men's recurve bronze, beating Dhiraj Bommadevara 6‑4."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "2afe1a5a075a7428",
+      "from": "05:00",
+      "to": "15:30"
+    },
+    "morning@16:00": {
+      "bullets": [
+        "India now has 20 gold, 26 silver and 36 bronze medals, ranking fourth.",
+        "Golds were won in women's recurve archery, women's individual golf, men's cricket and men's freestyle 57kg wrestling.",
+        "Silver came in women's team golf and bronze in men's recurve archery.",
+        "India finished 6th in men's golf team, 8th in girls' dinghy sailing and 6th in men's individual golf.",
+        "Men's hockey final started at 15:40, with India leading 1‑0 at 11 minutes before Malaysia equalised."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "5a1f0e922ea17a6e",
+      "from": "05:00",
+      "to": "16:00"
+    },
+    "morning@16:30": {
+      "bullets": [
+        "India added four golds, one silver and two bronzes, raising its tally to 20 gold, 26 silver, 37 bronze and moving to 4th place.",
+        "Golds came from women's archery recurve, women's golf individual, men's cricket and men's wrestling 57kg.",
+        "Silver was won in women's golf team, while bronzes were earned in men's archery recurve and men's wrestling 97kg.",
+        "India started the women's rugby sevens at 06:20, women's freestyle wrestling at 07:53 and 08:08, and men's volleyball at 09:30.",
+        "In the men's hockey final, India led 1‑0 at 11 minutes, then drew 1‑1 by 14 minutes as the match progressed."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "de2c979b65e2cbeb",
+      "from": "05:00",
+      "to": "16:30"
+    },
+    "morning@17:30": {
+      "bullets": [
+        "India added 5 gold, 2 silver and 2 bronze medals, bringing its tally to 21 gold, 27 silver and 37 bronze, ranking fourth.",
+        "Golds came from archery, golf, cricket and wrestling; silvers from golf team and women's wrestling; bronzes from archery and wrestling.",
+        "India finished 6th in men's golf team, 8th in girls' sailing, and 6th in women's rugby sevens.",
+        "Wrestling women's 57kg started at 07:53 and men's volleyball began at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "e7fc63ad02400b46",
+      "from": "05:00",
+      "to": "17:30"
+    },
+    "morning@18:00": {
+      "bullets": [
+        "India won five golds: archery (women's recurve), golf (women's individual), cricket, wrestling 57kg, and men's hockey.",
+        "India added two silvers in women's golf team and women's freestyle 53kg wrestling.",
+        "Bronze medals came from men's recurve archery and men's freestyle 97kg wrestling.",
+        "India’s men’s golf team placed sixth and the sailing girl finished eighth.",
+        "India started men’s volleyball at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "18d2ca80d0230d3e",
+      "from": "05:00",
+      "to": "18:00"
+    },
+    "morning@18:30": {
+      "bullets": [
+        "India won 5 golds, 2 silvers and 2 bronzes, raising its tally to 21‑27‑37 and moving to 4th place.",
+        "Golds came in women's archery, women's golf, men's cricket, men's freestyle 57kg wrestling and men's hockey.",
+        "Silver medals were earned in women's golf team and women's 53kg freestyle wrestling.",
+        "Bronze came from men's recurve archery and men's 97kg freestyle wrestling.",
+        "Men's volleyball competition began at 09:30."
+      ],
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9d2f6e79f16619bf",
+      "from": "05:00",
+      "to": "18:30"
     }
   }
 }
