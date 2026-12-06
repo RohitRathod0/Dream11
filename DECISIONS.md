@@ -85,3 +85,9 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 44. **The timeline is the scrubber.** It marks each moment India won a medal, but only medals already won by `t` (`medalMoments(feed)` reads only events that are done), so the bar never reveals a result ahead of the clock.
 45. **Scoreboard race line:** the nations just above and below India, with the deciding gap ("1 silver behind"), from `neighbours()` and `medalGap()` in `lib/medals.ts`.
 46. **Live score cards stay text.** Snapshots are free text from match reports, so headline live events get a banner card with the latest update rather than a parsed scoreline.
+
+## Phase 9: AI text and per-event Ask
+
+47. **The precomputed AI files had never been filled** (`data/ai/*.json` were empty), so "Rules in 30s" showed "not available yet" for every sport and "What's needed" never appeared. They were generated with `npm run precompute` on Groq (Gemini's key header can't be injected in the build environment). Running it in a sandbox behind a proxy needs `NODE_USE_ENV_PROXY=1` for Node's fetch. Five rules explainers were corrected by hand after review (breaking, ju-jitsu, tennis, golf, beach volleyball); their hashes still match the prompt, so a re-run keeps them. `validate-data` now fails if any sport lacks a rules explainer or any featured update lacks its "What's needed" line.
+48. **Ask about one event.** Every event's details sheet has an Ask box. The request carries `eventId` (validated against India events); the prompt names that event as built from the data (never from the fan's text), so "who won?" refers to it. Suggested questions fit the event's status at `t` and never mention a result or Player of the Match before it ends.
+49. **Ask sends compact JSON.** The whole day's data pretty-printed was ~8.9k tokens, over Groq's free-tier per-minute token limit (HTTP 413). Compact JSON is ~5.7k. Precomputed prompts keep pretty JSON so their stored hashes stay valid.

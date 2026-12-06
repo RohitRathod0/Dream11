@@ -67,7 +67,7 @@ export default function Home() {
       {open === "catchup" && <CatchUpSheet t={t} onClose={() => setOpen(null)} />}
       {open === "ask" && <AskBox t={t} onClose={() => setOpen(null)} />}
       {open && typeof open === "object" && "rules" in open && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
-      {matchEvent && <MatchSheet view={viewAt(matchEvent, t)} onRules={(sport) => setOpen({ rules: sport })} onClose={() => setOpen(null)} />}
+      {matchEvent && <MatchSheet view={viewAt(matchEvent, t)} t={t} onRules={(sport) => setOpen({ rules: sport })} onClose={() => setOpen(null)} />}
     </div>
   );
 }

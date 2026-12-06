@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { AskRequest, askContext, suggestedQuestions } from "../lib/ask";
+import { AskRequest, askContext, eventLabel, eventQuestions, suggestedQuestions } from "../lib/ask";
 import { events } from "../lib/schema";
 import { formatIST, toMs } from "../lib/replay";
 import { medalTableAt } from "../lib/medals";
@@ -98,5 +98,35 @@ describe("suggestedQuestions", () => {
         for (const e of events) if (toMs(e.startIST) > t) expect(q).not.toContain(e.name);
       }
     }
+  });
+});
+
+describe("asking about one event", () => {
+  it("AskRequest accepts an India event id and rejects anything else", () => {
+    expect(AskRequest.safeParse({ question: "Who won?", t: MID, eventId: "glf-m-ind" }).success).toBe(true);
+    expect(AskRequest.safeParse({ question: "Who won?", t: MID, eventId: "fbl-m" }).success).toBe(false); // not an India event
+    expect(AskRequest.safeParse({ question: "Who won?", t: MID, eventId: "nope" }).success).toBe(false);
+  });
+
+  it("labels events naturally, adding the sport only when the name lacks it", () => {
+    const byId = (id: string) => events.find((e) => e.id === id)!;
+    expect(eventLabel(byId("glf-m-ind"))).toBe("the golf men's individual stroke play");
+    expect(eventLabel(byId("glf-w-ind"))).toBe("the golf women's individual stroke play");
+    expect(eventLabel(byId("ckt-m"))).toBe("the men's cricket final: India vs Pakistan");
+  });
+
+  it("suggests questions that fit the event's status at t", () => {
+    expect(eventQuestions("hoc-m", MID)[0]).toBe("When does the men's hockey final: India vs Malaysia start?");
+    expect(eventQuestions("hoc-m", ist("16:00"))[0]).toBe("How is India doing in the men's hockey final: India vs Malaysia?");
+    expect(eventQuestions("ckt-m", ist("14:00"))[2]).toBe("Who was Player of the Match in the men's cricket final: India vs Pakistan?");
+    expect(eventQuestions("glf-m-ind", WINDOW_END)[1]).toBe("Who won the medals in the golf men's individual stroke play?");
+  });
+
+  it("never asks about Player of the Match before the event has ended", () => {
+    expect(eventQuestions("ckt-m", ist("13:31")).join(" ")).not.toContain("Player of the Match");
+  });
+
+  it("falls back to the general questions for an unknown id", () => {
+    expect(eventQuestions("nope", MID)).toEqual(suggestedQuestions(MID));
   });
 });

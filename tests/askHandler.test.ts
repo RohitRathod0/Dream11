@@ -36,6 +36,28 @@ describe("POST /api/ask", () => {
     expect(sent).toContain("12:00 IST");
   });
 
+  it("asked from an event's page: the prompt names that event, and failures suggest questions about it", async () => {
+    const f = vi.fn<typeof fetch>(async () => gemini('{"answer":"ok"}'));
+    const { handler } = setup(f);
+    await handler(post({ question: "Who won?", t: WINDOW_END, eventId: "glf-m-ind" }));
+    const sent = String(f.mock.calls[0][1]?.body);
+    expect(sent).toContain("the golf men's individual stroke play");
+    expect(sent).toContain("askedAbout");
+
+    const down = setup(vi.fn<typeof fetch>(async () => new Response("err", { status: 500 })));
+    const res = await down.handler(post({ question: "Who won?", t: WINDOW_END, eventId: "glf-m-ind" }));
+    expect(res.status).toBe(503);
+    expect((await res.json()).suggestions[0]).toBe("How did India do in the golf men's individual stroke play?");
+  });
+
+  it("rejects an unknown event id with a friendly 400 and no model call", async () => {
+    const f = vi.fn<typeof fetch>(async () => gemini('{"answer":"ok"}'));
+    const { handler } = setup(f);
+    const res = await handler(post({ question: "Who won?", t: MID, eventId: "nope" }));
+    expect(res.status).toBe(400);
+    expect(f).not.toHaveBeenCalled();
+  });
+
   it("allows 5 requests a minute per IP, then answers 429 with a friendly message and 3 suggestions", async () => {
     const f = vi.fn<typeof fetch>(async () => gemini('{"answer":"ok"}'));
     const { handler } = setup(f);

@@ -3,6 +3,7 @@
 import type { EventView } from "@/lib/replay";
 import { formatIST, toMs } from "@/lib/replay";
 import { medalFinal, sports } from "@/lib/schema";
+import { AskPanel } from "./AskBox";
 import Sheet from "./Sheet";
 import WhatsNeeded from "./WhatsNeeded";
 
@@ -31,7 +32,9 @@ function sourceLinks(view: EventView): string[] {
 
 // Match details for one India event as known at replay time t: where it is played, when, who is
 // playing for India, the updates so far, and, once it has ended, the podium and Player of the Match.
-export default function MatchSheet({ view, onRules, onClose }: { view: EventView; onRules: (sport: string) => void; onClose: () => void }) {
+type Props = { view: EventView; t: number; onRules: (sport: string) => void; onClose: () => void };
+
+export default function MatchSheet({ view, t, onRules, onClose }: Props) {
   const status = STATUS[view.status];
   const when =
     view.status === "upcoming"
@@ -88,6 +91,12 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
       )}
 
       {view.status === "live" && view.featured && <WhatsNeeded view={view} />}
+
+      <section className="mt-5 rounded-2xl border border-saffron/30 bg-ink/40 p-4" aria-label={`Ask about ${view.name}`}>
+        <h3 className="mb-3 font-display text-lg font-bold tracking-wide">ASK ABOUT THIS EVENT</h3>
+        {/* Keyed by event, so switching events starts a fresh question. */}
+        <AskPanel key={view.id} t={t} eventId={view.id} autoFocus={false} />
+      </section>
 
       {view.snapshots.length > 0 && (
         <section className="mt-4" aria-label="Updates so far">

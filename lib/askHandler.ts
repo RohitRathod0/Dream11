@@ -1,8 +1,9 @@
-import { AskRequest, MESSAGES, askContext, suggestedQuestions, type AskResponse } from "./ask";
+import { AskRequest, MESSAGES, askContext, eventLabel, eventQuestions, suggestedQuestions, type AskResponse } from "./ask";
 import { generateJson, type LlmOptions } from "./llm";
 import { askTask } from "./prompts";
 import { createRateLimiter, type RateLimiter } from "./ratelimit";
 import { REPLAY_END, REPLAY_START, formatIST } from "./replay";
+import { events } from "./schema";
 
 // Server-only POST /api/ask logic. app/api/ask/route.ts is a thin wrapper, so this can be tested
 // with a mocked fetch and a fresh rate limiter.
@@ -33,7 +34,10 @@ export function createAskHandler({ limiter = createRateLimiter(), llm = {}, time
     // Suggestions use the client's replay time when it is usable, so they never mention the future.
     const rawT = (body as { t?: unknown } | null)?.t;
     const t = typeof rawT === "number" && rawT >= REPLAY_START && rawT <= REPLAY_END ? rawT : REPLAY_START;
-    const fail = (message: string) => ({ ok: false as const, message, suggestions: suggestedQuestions(t) });
+    // Asked from an event's page: suggest questions about that event (unknown ids fall back).
+    const rawId = (body as { eventId?: unknown } | null)?.eventId;
+    const suggest = () => (typeof rawId === "string" ? eventQuestions(rawId, t) : suggestedQuestions(t));
+    const fail = (message: string) => ({ ok: false as const, message, suggestions: suggest() });
 
     const limit = limiter.check(clientIp(req));
     if (!limit.ok) return reply(fail(MESSAGES.rateLimited), 429, { "retry-after": String(Math.ceil(limit.retryAfterMs / 1000)) });
@@ -41,7 +45,8 @@ export function createAskHandler({ limiter = createRateLimiter(), llm = {}, time
     const parsed = AskRequest.safeParse(body);
     if (!parsed.success) return reply(fail(MESSAGES.invalid), 400);
 
-    const task = askTask(parsed.data.question, askContext(parsed.data.t));
+    const focus = events.find((e) => e.id === parsed.data.eventId);
+    const task = askTask(parsed.data.question, askContext(parsed.data.t), focus && eventLabel(focus));
     try {
       const g = await withTimeout(generateJson(task.prompt, task.schema, { timeoutMs: Math.min(8_000, timeoutMs), log, ...llm }), timeoutMs);
       return reply({ ok: true, answer: g.data.answer, asOf: formatIST(parsed.data.t) }, 200);
