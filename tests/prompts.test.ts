@@ -59,6 +59,10 @@ describe("rulesTask", () => {
 });
 
 describe("askTask", () => {
+  it("tells the model to explain missing live scores instead of a bare \"no data\"", () => {
+    expect(askTask("Scores?", askContext(ist("05:00"))).prompt.system).toMatch(/live scores for it aren't in the app, that its result will appear once it ends/);
+  });
+
   it("names the event the fan asked from, only when there is one", () => {
     const ctx = askContext(ist("12:00"));
     expect(askTask("Who won?", ctx).prompt.system).not.toMatch(/asking from the page/);

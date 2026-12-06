@@ -122,6 +122,13 @@ describe("asking about one event", () => {
     expect(eventQuestions("glf-m-ind", WINDOW_END)[1]).toBe("Who won the medals in the golf men's individual stroke play?");
   });
 
+  it("for a live event with no updates, only suggests questions the data can answer", () => {
+    const q = eventQuestions("glf-w-ind", WINDOW_START); // live from 03:13, no in-round updates
+    expect(q.join(" ")).not.toMatch(/How is India doing|What does India need/);
+    expect(q[0]).toBe("Who is competing for India in the golf women's individual stroke play?");
+    expect(eventQuestions("glf-w-ind", WINDOW_END)[0]).toBe("How did India do in the golf women's individual stroke play?");
+  });
+
   it("never asks about Player of the Match before the event has ended", () => {
     expect(eventQuestions("ckt-m", ist("13:31")).join(" ")).not.toContain("Player of the Match");
   });

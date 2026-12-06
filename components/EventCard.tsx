@@ -93,6 +93,7 @@ export default function EventCard({ view, onRules, onOpen }: Props) {
           <p className="truncate text-xs text-muted">{view.indiaAthletes.join(", ")}</p>
         )}
         {live && snapshot && <p className="mt-1 text-sm text-white/80">{snapshot.summary}</p>}
+        {live && !snapshot && <p className="mt-1 text-xs text-muted">No live scores · result when it ends</p>}
       </div>
       <div className="flex shrink-0 flex-col items-end gap-2">
         {live && <span className="rounded-md bg-live px-2 py-0.5 text-[10px] font-bold text-white">LIVE</span>}

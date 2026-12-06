@@ -92,6 +92,12 @@ export default function MatchSheet({ view, t, onRules, onClose }: Props) {
 
       {view.status === "live" && view.featured && <WhatsNeeded view={view} />}
 
+      {view.status === "live" && view.snapshots.length === 0 && (
+        <p className="mt-4 rounded-2xl border border-dashed border-line p-4 text-sm text-muted">
+          No live scores for this event in the replay. The result appears here as soon as it ends.
+        </p>
+      )}
+
       <section className="mt-5 rounded-2xl border border-saffron/30 bg-ink/40 p-4" aria-label={`Ask about ${view.name}`}>
         <h3 className="mb-3 font-display text-lg font-bold tracking-wide">ASK ABOUT THIS EVENT</h3>
         {/* Keyed by event, so switching events starts a fresh question. */}

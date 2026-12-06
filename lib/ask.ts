@@ -93,6 +93,9 @@ export function eventQuestions(eventId: string, t: number, events: Event[] = all
   const label = eventLabel(e);
   const v = eventsAt(t, [e])[0];
   if (v.status === "upcoming") return [`When does ${label} start?`, `Who is competing for India in ${label}?`, `Where is ${label} being held?`];
+  if (v.status === "live" && v.snapshots.length === 0)
+    // No in-progress updates for this event in the data: only ask what the data can answer.
+    return [`Who is competing for India in ${label}?`, `Where is ${label} being held?`, `How many medals has India won today so far?`];
   if (v.status === "live") return [`How is India doing in ${label}?`, `What does India need to win a medal in ${label}?`, `Where is ${label} being held?`];
   return [
     `How did India do in ${label}?`,
