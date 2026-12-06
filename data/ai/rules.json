@@ -1,3 +1,164 @@
 {
-  "entries": {}
+  "entries": {
+    "archery": {
+      "wins": "The archer who first reaches 6 set points in the match wins.",
+      "scoring": "Each arrow scores 1–10; three arrows form a set, the set winner gets 2 points (1 each for a tie), and the first to 6 points wins the match.",
+      "watch": "Watch the wind, it can shift arrows and change scores dramatically.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9a14072306670d22"
+    },
+    "beach-volleyball": {
+      "wins": "The team that wins two out of three sets wins the match.",
+      "scoring": "Each set is played to 21 points using rally scoring; a team must lead by at least two points. If a third set is needed, it is played to 15 points, also with a two‑point margin.",
+      "watch": "Watch the hand signals behind a player's back before a serve: they tell the partner which block is coming.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4339e447d820a7c5"
+    },
+    "breaking": {
+      "wins": "Breakers battle one-on-one over a set number of rounds; whoever wins more rounds on the judges' votes wins the battle.",
+      "scoring": "In each round the judges compare the two breakers on technique, vocabulary, execution, musicality and originality, and vote for the better one.",
+      "watch": "Watch for power moves and freezes landed on the beat, and for slips or repeated moves, which the judges mark down.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b69daba513b839d6"
+    },
+    "cricket": {
+      "wins": "The side that scores more runs in its 20 overs wins; if tied, a Super Over decides.",
+      "scoring": "Runs come from the bat (singles, fours, sixes) and extras; each bowler delivers up to 4 overs, total 20 overs per innings.",
+      "watch": "Watch the bowler’s variations in the death overs and how the fielding side sets the circle to limit quick singles.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "7c3f81d4350ccb62"
+    },
+    "football": {
+      "wins": "The team that scores more goals than the opponent wins the match.",
+      "scoring": "Each goal counts as one point; a regular game is 90 minutes, with extra time and a penalty shoot‑out if tied in knockout stages.",
+      "watch": "Watch for offside calls and the referee’s added injury time, which can change the outcome.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "cea8fb97b211035e"
+    },
+    "golf": {
+      "wins": "The player or team with the lowest total strokes after all rounds wins.",
+      "scoring": "Each round is 18 holes and every stroke counts; scores are added up over the rounds, and a team's score is built from its players' scores each round.",
+      "watch": "Watch for tricky hazards and the pressure on the final holes, where a single bad shot can swing the leaderboard.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9e37fe22467a2d14"
+    },
+    "hockey": {
+      "wins": "The team that scores more goals than the opponent wins; if tied, a shoot‑out decides the winner.",
+      "scoring": "A goal counts as one point when the ball fully crosses the line inside the circle; the match lasts 60 minutes, split into four 15‑minute quarters.",
+      "watch": "Watch for penalty corners, as they often lead to quick, decisive goals.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "cea652bb1f297024"
+    },
+    "ju-jitsu": {
+      "wins": "A fighter wins by making the opponent submit, or by having more points when time runs out.",
+      "scoring": "This is ground fighting: points come from takedowns, sweeps, passing the guard, mount and back control, and a submission ends the bout at once.",
+      "watch": "Watch for chokes and joint locks: one tap ends the bout, whatever the score.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "ea696611a3db601c"
+    },
+    "judo": {
+      "wins": "The team that wins the majority of the individual bouts (usually three out of five) wins the match.",
+      "scoring": "A bout ends with an ippon (full point) or by accumulating two waza‑ari; lesser scores and penalties (shido) also affect the result.",
+      "watch": "Watch for shido penalties, as three shidos give the opponent an ippon and can turn the tide.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "b35f79d2b28e45dc"
+    },
+    "padel": {
+      "wins": "The pair that wins two out of three sets wins the match.",
+      "scoring": "Points go 0‑15‑30‑40, a game needs a two‑point lead, sets are first to six games with a tie‑break at 6‑6, and the match is best‑of‑three sets.",
+      "watch": "Watch the wall rebounds – after the ball bounces once on the floor it may hit the glass or mesh walls, changing angles quickly.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f38b2f0c471c7cce"
+    },
+    "rhythmic-gymnastics": {
+      "wins": "The gymnast or group with the highest combined total score from all their routines wins.",
+      "scoring": "Each routine is judged on difficulty, execution and artistry; the D‑score and E‑score are added, with penalties subtracted, and the totals from all routines are summed.",
+      "watch": "Watch for drops or loss of the apparatus and for synchronization errors in the group routine.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "906268e6f02f4aa4"
+    },
+    "rugby-sevens": {
+      "wins": "The team that scores more points by the end of the 14‑minute match (or after extra‑time if tied) wins.",
+      "scoring": "A try is 5 points, a conversion kick is 2 points, and a penalty or drop goal is 3 points; matches are two 7‑minute halves.",
+      "watch": "Watch for rapid turnovers and the speed of the conversion, as they can swing the result in seconds.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "9fe6a1cf42f7fd0c"
+    },
+    "sailing": {
+      "wins": "The boat or board with the lowest total points after all races wins the event.",
+      "scoring": "Each race awards points equal to the finishing position (1 point for first, 2 for second, etc.); the sailor’s worst score is usually discarded, and the sum of the remaining points determines the final ranking.",
+      "watch": "Watch for changing wind direction and speed, which can dramatically alter tactics around the course marks.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "cb73d3431f144ea2"
+    },
+    "sepak-takraw": {
+      "wins": "The team that wins two out of three sets wins the match.",
+      "scoring": "Each set is played to 21 points (must lead by two); a point is scored on every rally when the ball lands in the opponent’s quadrant or the opponent commits a fault.",
+      "watch": "Watch the serve and the three‑touch rule—players have only three contacts to return the ball, and a powerful spike can end the rally.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "6e00bffe516cb457"
+    },
+    "softball": {
+      "wins": "The team that scores more runs after the scheduled seven innings (or extra innings if tied) wins the game.",
+      "scoring": "Runs are earned when a batter safely reaches home plate after touching first, second and third base; each inning gives both sides a chance to bat.",
+      "watch": "Watch the pitcher’s delivery and the defense’s fielding, as a single mistake can change the lead quickly.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f943889d1ab45d7c"
+    },
+    "sport-climbing": {
+      "wins": "The climber who reaches the highest hold on the route within the time limit wins.",
+      "scoring": "Points are awarded for the highest hold touched; the furthest progress determines the rank, with ties broken by time or previous round scores.",
+      "watch": "Watch for how climbers manage the crux sections and clip their rope to avoid falls.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "f38a6dd9b73d268b"
+    },
+    "taekwondo": {
+      "wins": "The competitor who scores more points or achieves a knockout wins the bout.",
+      "scoring": "Points are awarded for accurate kicks and punches: 1 point for a body punch, 2 for a body kick, 3 for a head kick, with extra points for spinning techniques.",
+      "watch": "Watch for spinning head kicks, which earn extra points and can turn the match quickly.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "c9422fe3604d0f13"
+    },
+    "tennis": {
+      "wins": "A player or pair wins a match by taking the required number of sets, usually best of three.",
+      "scoring": "Points go love, 15, 30, 40, then game; a game requires a two‑point lead, six games win a set and a tie‑break decides a 6‑6 set.",
+      "watch": "Watch the tie-break at 6-6: the first to seven points, two clear, takes the set.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "1a0bbd5a7a06cbef"
+    },
+    "volleyball": {
+      "wins": "A team wins the match by taking three out of five sets.",
+      "scoring": "Each set is played to 25 points (15 in the fifth set) using rally scoring; a team must lead by at least two points to claim the set.",
+      "watch": "Watch the rotation and the front‑row players for illegal net touches or a foot crossing the center line.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "4e195a64409c5bea"
+    },
+    "wrestling": {
+      "wins": "A wrestler wins by pinning both opponent’s shoulders to the mat, by achieving a 10‑point technical superiority, or by having more points when time expires.",
+      "scoring": "Points are awarded for takedowns, reversals, exposures (turning the opponent’s back to the mat), and for opponent penalties; the higher total decides the match.",
+      "watch": "Watch for quick leg attacks that can lead to exposure points and for the referee’s passivity warnings that can end a bout early.",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "hash": "69f6df35554c1fa5"
+    }
+  }
 }
