@@ -8,7 +8,7 @@ import MedalTable, { IndiaStrip } from "@/components/MedalTable";
 import NowNextFeed from "@/components/NowNextFeed";
 import ReplayBar, { type Speed } from "@/components/ReplayBar";
 import RulesSheet from "@/components/RulesSheet";
-import { indiaFeed } from "@/lib/feed";
+import { indiaFeed, medalMoments } from "@/lib/feed";
 import { medalTableAt } from "@/lib/medals";
 import { REPLAY_END, REPLAY_START, advance, viewAt } from "@/lib/replay";
 import { events } from "@/lib/schema";
@@ -44,25 +44,25 @@ export default function Home() {
   const matchEvent = open && typeof open === "object" && "match" in open ? events.find((e) => e.id === open.match) : undefined;
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-28">
-      <ReplayBar t={t} playing={running} speed={speed} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
+    <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-32">
+      <ReplayBar t={t} playing={running} speed={speed} moments={medalMoments(feed)} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
       <main>
         <IndiaStrip table={table} t={t} />
         <NowNextFeed feed={feed} onRules={(sport) => setOpen({ rules: sport })} onOpen={(id) => setOpen({ match: id })} />
         <MedalTable table={table} t={t} />
-        <p className="mx-4 mt-6 text-[11px] leading-relaxed text-white/40">
+        <p className="mx-5 mt-6 text-[11px] leading-relaxed text-muted">
           Replay of India&apos;s final day at the 20th Asian Games, Aichi-Nagoya 2026. Results appear only once each event has ended in replay time.
         </p>
       </main>
 
-      <div className="fixed bottom-4 left-1/2 z-30 flex w-full max-w-[430px] -translate-x-1/2 justify-end gap-2 px-4">
-        <button onClick={() => setOpen("catchup")} className="rounded-full bg-[#138808] px-4 py-3 text-sm font-semibold shadow-lg">
+      <nav className="fixed bottom-0 left-1/2 z-30 flex w-full max-w-[430px] -translate-x-1/2 gap-2.5 border-t border-line bg-ink/95 px-5 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur" aria-label="AI help">
+        <button onClick={() => setOpen("catchup")} className="h-12 flex-1 rounded-2xl border border-line bg-panel text-[15px] font-semibold">
           Catch me up
         </button>
-        <button onClick={() => setOpen("ask")} className="rounded-full bg-[#FF9933] px-4 py-3 text-sm font-semibold text-black shadow-lg">
+        <button onClick={() => setOpen("ask")} className="h-12 flex-1 rounded-2xl bg-saffron text-[15px] font-semibold text-ink">
           Ask
         </button>
-      </div>
+      </nav>
 
       {open === "catchup" && <CatchUpSheet t={t} onClose={() => setOpen(null)} />}
       {open === "ask" && <AskBox t={t} onClose={() => setOpen(null)} />}

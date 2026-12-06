@@ -78,3 +78,10 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 40. **Venues** (`event.venue`, all 18 India events): the venue for that sport on 3 Oct in the official Venue Opening Schedule (28 Sep), with the city from the official Guidebook's "Sports & Venues at a Glance". Volleyball had two venues; India's 5th–6th match vs Thailand is placed at Okazaki Chuo Sogo Park Gymnasium by the official match result PDF. The venue is known before an event starts, so it is never hidden.
 41. **Player of the Match** (`event.playerOfMatch`) is a result: `viewAt` hides it until the event ends. Only the cricket final has one (Abhishek Sharma, Free Press Journal). The hockey final has none: the FIH match page and the tournament awards report list no award for it, so none is shown. Individual events have no such award; their podium is the equivalent.
 42. **Ask** gets India events' venues, and the Player of the Match once an event is done.
+
+## Phase 8: Redesign (broadcast scoreboard)
+
+43. **Look:** direction A of the three mockups ("broadcast scoreboard"), with direction C's day timeline as the replay control. Dark navy, Barlow Condensed for numbers and headings (via `next/font`), saffron as the one accent, medal colours only for medals. Colours are Tailwind theme tokens in `app/globals.css`.
+44. **The timeline is the scrubber.** It marks each moment India won a medal, but only medals already won by `t` (`medalMoments(feed)` reads only events that are done), so the bar never reveals a result ahead of the clock.
+45. **Scoreboard race line:** the nations just above and below India, with the deciding gap ("1 silver behind"), from `neighbours()` and `medalGap()` in `lib/medals.ts`.
+46. **Live score cards stay text.** Snapshots are free text from match reports, so headline live events get a banner card with the latest update rather than a parsed scoreline.

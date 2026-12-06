@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { indiaFeed } from "../lib/feed";
+import { indiaFeed, medalMoments } from "../lib/feed";
 import { MID, WINDOW_END, WINDOW_START, ist, makeEvent } from "./helpers";
 
 const ids = (views: { id: string }[]) => views.map((v) => v.id);
@@ -56,5 +56,28 @@ describe("indiaFeed (fixtures)", () => {
   it("puts featured live events first", () => {
     const f = indiaFeed(ist("09:30"), [ev("early", "08:00", "12:00"), ev("feat", "09:00", "12:00", true)]);
     expect(ids(f.live)).toEqual(["feat", "early"]);
+  });
+});
+
+describe("medalMoments", () => {
+  it("lists India's medals that have happened by t, earliest first", () => {
+    const m = medalMoments(indiaFeed(MID));
+    expect(m.map((x) => [x.id, x.outcome])).toEqual([
+      ["arc-w-recurve-ind", "gold"],
+      ["glf-w-ind", "gold"],
+      ["glf-w-team", "silver"],
+      ["arc-m-recurve-ind", "bronze"],
+    ]);
+  });
+
+  it("is empty at the start and has all 9 medals at the end", () => {
+    expect(medalMoments(indiaFeed(WINDOW_START))).toEqual([]);
+    expect(medalMoments(indiaFeed(WINDOW_END))).toHaveLength(9);
+  });
+
+  it("never includes an event that hasn't ended", () => {
+    const e = makeEvent({ id: "x", indiaAthletes: ["A"], indiaOutcome: "gold", result: { gold: "IND", silver: "UZB", bronze: [] } });
+    expect(medalMoments(indiaFeed(ist("10:59"), [e]))).toEqual([]);
+    expect(medalMoments(indiaFeed(ist("11:00"), [e])).map((x) => x.id)).toEqual(["x"]);
   });
 });

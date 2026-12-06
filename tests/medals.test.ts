@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { medalDelta, medalTableAt, topWithIndia } from "../lib/medals";
+import { medalDelta, medalGap, medalTableAt, neighbours, topWithIndia } from "../lib/medals";
 import type { Medal } from "../lib/schema";
 import { MID, WINDOW_END, WINDOW_START, ist, makeEvent } from "./helpers";
 
@@ -96,5 +96,31 @@ describe("topWithIndia", () => {
   it("pins India below the top n when it is outside", () => {
     const rows = topWithIndia(medalTableAt(WINDOW_START), 3);
     expect(rows.map((r) => r.code)).toEqual(["CHN", "JPN", "KOR", "IND"]);
+  });
+});
+
+describe("medalGap / neighbours", () => {
+  const m = (gold: number, silver: number, bronze: number): Medal => ({ country: "X", code: "XXX", gold, silver, bronze });
+
+  it("names the deciding tier, pluralised", () => {
+    expect(medalGap(m(20, 26, 37), m(20, 25, 23))).toBe("1 silver");
+    expect(medalGap(m(37, 43, 67), m(20, 26, 37))).toBe("17 golds");
+    expect(medalGap(m(1, 1, 3), m(1, 1, 1))).toBe("2 bronzes");
+    expect(medalGap(m(1, 1, 1), m(1, 1, 1))).toBe("level");
+  });
+
+  it("finds India's neighbours at 16:30: Korea above, Uzbekistan one silver behind", () => {
+    const table = medalTableAt(ist("16:30"));
+    const { above, below } = neighbours(table);
+    expect(above?.code).toBe("KOR");
+    expect(below?.code).toBe("UZB");
+    expect(medalGap(table.find((r) => r.code === "IND")!, below!)).toBe("1 silver");
+  });
+
+  it("returns nulls at the edges and for an unknown code", () => {
+    const table = medalTableAt(WINDOW_END);
+    expect(neighbours(table, "CHN").above).toBeNull();
+    expect(neighbours(table, table.at(-1)!.code).below).toBeNull();
+    expect(neighbours(table, "ZZZ")).toEqual({ above: null, below: null });
   });
 });

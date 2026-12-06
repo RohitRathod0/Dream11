@@ -42,3 +42,22 @@ export function topWithIndia(table: MedalRow[], n = 10): MedalRow[] {
   const india = table.find((r) => r.code === "IND");
   return india && !top.includes(india) ? [...top, india] : top;
 }
+
+const TIERS = ["gold", "silver", "bronze"] as const;
+
+// How far apart two rows are, in the tier that decides their order: "1 silver", "17 golds".
+// "level" when they are tied on all three.
+export function medalGap(a: Medal, b: Medal): string {
+  for (const k of TIERS) {
+    const n = Math.abs(a[k] - b[k]);
+    if (n > 0) return `${n} ${k}${n > 1 ? "s" : ""}`;
+  }
+  return "level";
+}
+
+// The rows just above and just below a country in the table, for the "race" line.
+export function neighbours(table: MedalRow[], code = "IND"): { above: MedalRow | null; below: MedalRow | null } {
+  const i = table.findIndex((r) => r.code === code);
+  if (i < 0) return { above: null, below: null };
+  return { above: table[i - 1] ?? null, below: table[i + 1] ?? null };
+}

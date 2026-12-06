@@ -14,3 +14,13 @@ export function indiaFeed(t: number, events: Event[] = allEvents): IndiaFeed {
     done: views.filter((v) => v.status === "done").sort((a, b) => toMs(b.endIST) - toMs(a.endIST)),
   };
 }
+
+export type MedalMoment = { id: string; name: string; atMs: number; outcome: "gold" | "silver" | "bronze" };
+
+// The instants India won a medal, from the events already done in the feed (so never ahead of t),
+// earliest first. Drawn as markers on the replay timeline.
+export function medalMoments(feed: IndiaFeed): MedalMoment[] {
+  return feed.done
+    .flatMap((v) => (v.indiaOutcome && v.indiaOutcome !== "none" ? [{ id: v.id, name: v.name, atMs: toMs(v.endIST), outcome: v.indiaOutcome }] : []))
+    .sort((a, b) => a.atMs - b.atMs);
+}

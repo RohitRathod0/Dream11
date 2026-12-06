@@ -12,8 +12,8 @@ const country = (code: string) => countries.get(code) ?? code;
 const hhmm = (iso: string) => formatIST(toMs(iso));
 
 const STATUS = {
-  live: { label: "Live", className: "bg-red-600 text-white" },
-  upcoming: { label: "Upcoming", className: "bg-white/10 text-white/80" },
+  live: { label: "Live", className: "bg-live text-white" },
+  upcoming: { label: "Upcoming", className: "bg-line text-white/80" },
   done: { label: "Final", className: "bg-[#138808] text-white" },
 } as const;
 
@@ -42,7 +42,7 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
 
   return (
     <Sheet title={view.name} onClose={onClose}>
-      <div className="-mt-2 mb-4 flex items-center gap-2 text-[11px] uppercase tracking-wider text-white/50">
+      <div className="-mt-2 mb-4 flex items-center gap-2 text-[11px] uppercase tracking-wider text-muted">
         <span>{sportName(view.sport)}</span>
         <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${status.className}`}>{status.label}</span>
       </div>
@@ -50,22 +50,22 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
       <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 text-sm">
         {view.venue && (
           <>
-            <dt className="text-white/50">Venue</dt>
+            <dt className="text-muted">Venue</dt>
             <dd>
               <span className="font-medium">{view.venue.name}</span>
               <span className="block text-xs text-white/60">{view.venue.city}, Japan</span>
             </dd>
           </>
         )}
-        <dt className="text-white/50">Time</dt>
+        <dt className="text-muted">Time</dt>
         <dd>{when} · Sat 3 Oct</dd>
-        <dt className="text-white/50">India</dt>
+        <dt className="text-muted">India</dt>
         <dd>{view.indiaAthletes.join(", ")}</dd>
       </dl>
 
       {view.status === "done" && view.indiaOutcome && (
-        <section className="mt-4 rounded-xl border border-white/10 bg-white/[0.04] p-3" aria-label="Result">
-          <p className="font-semibold">{OUTCOME[view.indiaOutcome]}</p>
+        <section className="mt-4 rounded-2xl bg-ink/60 p-4" aria-label="Result">
+          <p className="font-display text-xl font-bold">{OUTCOME[view.indiaOutcome]}</p>
           {view.resultSummary && <p className="mt-1 text-sm text-white/75">{view.resultSummary}</p>}
           {view.result && (
             <ol className="mt-3 space-y-1 text-sm" aria-label="Podium">
@@ -80,10 +80,10 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
       )}
 
       {view.playerOfMatch && (
-        <section className="mt-3 rounded-xl border border-[#FF9933]/30 bg-[#FF9933]/[0.08] p-3" aria-label="Player of the Match">
-          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#FF9933]">Player of the Match</p>
-          <p className="mt-0.5 font-semibold">{view.playerOfMatch.name}</p>
-          <p className="text-sm text-white/75">{view.playerOfMatch.reason}</p>
+        <section className="mt-3 rounded-2xl bg-saffron p-4 text-ink" aria-label="Player of the Match">
+          <p className="text-[11px] font-bold tracking-widest uppercase">Player of the Match</p>
+          <p className="mt-0.5 font-display text-2xl font-bold">{view.playerOfMatch.name}</p>
+          <p className="text-sm text-ink/80">{view.playerOfMatch.reason}</p>
         </section>
       )}
 
@@ -95,7 +95,7 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
           <ol className="space-y-2 border-l border-white/15 pl-3 text-sm">
             {[...view.snapshots].reverse().map((s) => (
               <li key={s.atIST}>
-                <span className="font-mono text-xs text-white/50">
+                <span className="font-display text-sm font-bold text-saffron">
                   {s.timeApprox ? "~" : ""}
                   {hhmm(s.atIST)}
                 </span>{" "}
@@ -106,11 +106,11 @@ export default function MatchSheet({ view, onRules, onClose }: { view: EventView
         </section>
       )}
 
-      <button onClick={() => onRules(view.sport)} className="mt-4 w-full rounded-lg border border-white/15 py-2 text-sm text-white/80 hover:border-[#FF9933]/60">
+      <button onClick={() => onRules(view.sport)} className="mt-5 h-12 w-full rounded-2xl border border-line text-sm font-semibold text-white/85 hover:border-saffron/60">
         {sportName(view.sport)}: rules in 30s
       </button>
 
-      <p className="mt-3 text-[11px] leading-relaxed text-white/40">
+      <p className="mt-3 text-[11px] leading-relaxed text-muted">
         Sources:{" "}
         {sourceLinks(view).map((u, i) => (
           <span key={u}>

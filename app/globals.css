@@ -3,6 +3,16 @@
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-barlow);
+  --color-ink: #0a0f1e;
+  --color-panel: #121a30;
+  --color-line: #222b45;
+  --color-muted: #9aa3ba;
+  --color-saffron: #ff9933;
+  --color-live: #ff4d4d;
+  --color-gold: #f5c451;
+  --color-silver: #c9ced6;
+  --color-bronze: #d08a4e;
 }
 
 :root {
@@ -10,7 +20,44 @@
 }
 
 body {
-  background: #0b1220;
-  color: #f3f4f6;
+  background: #0a0f1e;
+  color: #f4f6fb;
   font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Replay scrubber: a thin track with a large, easy-to-grab thumb. */
+.scrubber {
+  appearance: none;
+  background: transparent;
+  height: 44px;
+}
+.scrubber::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: transparent;
+}
+.scrubber::-moz-range-track {
+  height: 4px;
+  background: transparent;
+}
+.scrubber::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: #ff9933;
+  border: 3px solid #0a0f1e;
+}
+.scrubber::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ff9933;
+  border: 3px solid #0a0f1e;
+}
+.scrubber:focus-visible {
+  outline: 2px solid #ff9933;
+  outline-offset: 2px;
+  border-radius: 4px;
 }
