@@ -1,9 +1,28 @@
 import { describe, expect, it } from "vitest";
 import { events } from "../lib/schema";
-import { eventStatus, eventsAt, latestSnapshot, viewAt } from "../lib/replay";
+import { REPLAY_END, REPLAY_START, advance, eventStatus, eventsAt, formatIST, latestSnapshot, viewAt } from "../lib/replay";
 import { MID, WINDOW_END, WINDOW_START, ist, makeEvent } from "./helpers";
 
 const byId = (id: string) => events.find((e) => e.id === id)!;
+
+describe("clock", () => {
+  it("replay bounds come from games.json", () => {
+    expect(REPLAY_START).toBe(WINDOW_START);
+    expect(REPLAY_END).toBe(WINDOW_END);
+  });
+
+  it("advance moves speed × real time and stops at the end", () => {
+    expect(advance(ist("10:00"), 60, 1000)).toBe(ist("10:01"));
+    expect(advance(ist("10:00"), 1, 250)).toBe(ist("10:00") + 250);
+    expect(advance(ist("18:59"), 60, 5000)).toBe(WINDOW_END);
+  });
+
+  it("formatIST shows 24h IST time", () => {
+    expect(formatIST(ist("05:00"))).toBe("05:00");
+    expect(formatIST(ist("17:18"))).toBe("17:18");
+    expect(formatIST(Date.UTC(2026, 9, 3, 0, 0))).toBe("05:30");
+  });
+});
 
 describe("eventStatus", () => {
   const e = makeEvent(); // 10:00–11:00

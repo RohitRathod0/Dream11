@@ -12,8 +12,9 @@ describe("indiaFeed (real data)", () => {
     expect(f.done).toEqual([]);
   });
 
-  it("mid-window: cricket live without result, hockey next, latest result first", () => {
+  it("mid-window: featured live events first, cricket without result, hockey next, latest result first", () => {
     const f = indiaFeed(MID);
+    expect(ids(f.live).slice(0, 4)).toEqual(["wre-w-53", "wre-m-fs57", "ckt-m", "glf-m-team"]);
     const cricket = f.live.find((v) => v.id === "ckt-m")!;
     expect(cricket.result).toBeNull();
     expect(ids(f.next)).toEqual(["hoc-m"]);
@@ -43,11 +44,17 @@ describe("indiaFeed (fixtures)", () => {
     expect(ids(f.live)).toEqual(["b"]);
   });
 
+  const ev = (id: string, start: string, end: string, featured = false) =>
+    makeEvent({ id, featured, indiaAthletes: ["X"], indiaOutcome: "none", startIST: `2026-10-03T${start}:00+05:30`, endIST: `2026-10-03T${end}:00+05:30` });
+
   it("sorts live and next by start time", () => {
-    const ev = (id: string, start: string, end: string) =>
-      makeEvent({ id, indiaAthletes: ["X"], indiaOutcome: "none", startIST: `2026-10-03T${start}:00+05:30`, endIST: `2026-10-03T${end}:00+05:30` });
     const f = indiaFeed(ist("09:30"), [ev("late", "09:00", "12:00"), ev("early", "08:00", "12:00"), ev("n2", "11:00", "12:00"), ev("n1", "10:00", "12:00")]);
     expect(ids(f.live)).toEqual(["early", "late"]);
     expect(ids(f.next)).toEqual(["n1", "n2"]);
+  });
+
+  it("puts featured live events first", () => {
+    const f = indiaFeed(ist("09:30"), [ev("early", "08:00", "12:00"), ev("feat", "09:00", "12:00", true)]);
+    expect(ids(f.live)).toEqual(["feat", "early"]);
   });
 });

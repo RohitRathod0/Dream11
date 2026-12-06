@@ -28,6 +28,14 @@ export function medalTableAt(t: number, start: Medal[] = medalStart, events: Eve
   }));
 }
 
+// Medals a country won between two replay times (from < to).
+export function medalDelta(code: string, from: number, to: number, events: Event[] = allEvents) {
+  const at = (t: number) => medalTableAt(t, medalStart, events).find((r) => r.code === code)!;
+  const a = at(from);
+  const b = at(to);
+  return { gold: b.gold - a.gold, silver: b.silver - a.silver, bronze: b.bronze - a.bronze };
+}
+
 // Top n rows, with India appended when it is outside them.
 export function topWithIndia(table: MedalRow[], n = 10): MedalRow[] {
   const top = table.slice(0, n);

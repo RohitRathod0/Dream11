@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { medalTableAt, topWithIndia } from "../lib/medals";
+import { medalDelta, medalTableAt, topWithIndia } from "../lib/medals";
 import type { Medal } from "../lib/schema";
 import { MID, WINDOW_END, WINDOW_START, ist, makeEvent } from "./helpers";
 
@@ -74,6 +74,15 @@ describe("medalTableAt (fixtures)", () => {
   it("throws on an unknown country code", () => {
     const e = makeEvent({ result: { gold: "XXX", silver: "UZB", bronze: [] } });
     expect(() => medalTableAt(ist("11:00"), start, [e])).toThrow(/XXX/);
+  });
+});
+
+describe("medalDelta", () => {
+  it("counts India's medals won between two times", () => {
+    expect(medalDelta("IND", WINDOW_START, WINDOW_END)).toEqual({ gold: 5, silver: 2, bronze: 2 });
+    // 17:00 → 17:30: hockey gold (17:18) and Antim's silver (17:05).
+    expect(medalDelta("IND", ist("17:00"), ist("17:30"))).toEqual({ gold: 1, silver: 1, bronze: 0 });
+    expect(medalDelta("IND", ist("05:00"), ist("05:30"))).toEqual({ gold: 0, silver: 0, bronze: 0 });
   });
 });
 

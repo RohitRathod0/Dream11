@@ -37,3 +37,12 @@ Choices not covered by the PRD, or where the PRD had to bend to the real data.
 14. **Medal table ranking:** gold → silver → bronze. Rows tied on all three share a rank and are listed by country name. `topWithIndia` appends India's row when it is outside the top n.
 15. **Rolldown native bindings as root `optionalDependencies`.** Vitest runs on rolldown, which is installed as a peer dependency of Vite. npm 11 leaves a peer's platform-specific optional packages out of the lockfile (npm/cli#4828), so Vitest failed with "Cannot find native binding" after any `npm install`. Regenerating the lockfile fixed it only until the next install. Declaring `@rolldown/binding-{win32-x64-msvc,linux-x64-gnu,darwin-arm64}` at 1.3.4 in `optionalDependencies` keeps them in the lockfile, which survives `npm install` and `npm ci`. **Bump these versions together with vitest/rolldown.** Next.js's own Linux binaries (SWC, lightningcss, Tailwind oxide) were already in the lockfile.
 16. **Node pinned to the current LTS, 26.14.0** (`.nvmrc`, `engines.node >=26.14.0`). The local machine still runs Node 22.19.0, which only produces an engine warning.
+
+## Phase 3: UI on static data
+
+17. **`app/page.tsx` is a single client component** that holds the replay clock (`t`, play/pause, speed) and derives everything else with `medalTableAt(t)` and `indiaFeed(t)`. The JSON data ships in the client bundle; there is no fetching. The default speed is 60× (1 real second = 1 replay minute), so the full day plays in 14 minutes. Pressing play at the end restarts from 05:00.
+18. **India strip and delta badge:** the badge shows medals India won in the last 30 replay minutes (`medalDelta`). It is a pure function of `t`, so it behaves the same when scrubbing the slider back and forth.
+19. **The live feed lists featured events first**, then by start time. At midday 13 India events are live, and otherwise the events with snapshots (cricket, wrestling finals) sit below golf and taekwondo.
+20. **`components/Sheet.tsx`** is a shared bottom sheet for Rules, Catch me up and Ask (not in the PRD's file list), to avoid three copies.
+21. **Placeholders until Phases 4/5:** "What's needed" shows a dashed "coming soon" box on live featured cards; the Rules and Catch-up sheets show skeleton lines; the Ask input is disabled. Data is static, so there is nothing else to load.
+22. **Snapshot times with `timeApprox: true` are shown as "by ~HH:MM".**

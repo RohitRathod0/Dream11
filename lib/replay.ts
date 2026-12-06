@@ -1,9 +1,27 @@
-import { events as allEvents, type Event, type Snapshot } from "./schema";
+import { events as allEvents, games, type Event, type Snapshot } from "./schema";
 
 export type Status = "upcoming" | "live" | "done";
 
 // The replay clock is a plain epoch-ms number.
 export const toMs = (iso: string): number => new Date(iso).getTime();
+
+export const REPLAY_START = toMs(games.replayStartIST);
+export const REPLAY_END = toMs(games.replayEndIST);
+
+// One clock tick: move dtMs of real time forward at `speed`, never past `end`.
+export function advance(t: number, speed: number, dtMs: number, end: number = REPLAY_END): number {
+  return Math.min(end, t + speed * dtMs);
+}
+
+const istFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Kolkata",
+  hour: "2-digit",
+  minute: "2-digit",
+  hourCycle: "h23",
+});
+
+// "HH:MM" in IST, identical on server and client.
+export const formatIST = (ms: number): string => istFormat.format(ms);
 
 // An event is done from the moment it ends (its result becomes visible exactly at endIST).
 export function eventStatus(event: Event, t: number): Status {
