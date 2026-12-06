@@ -1,0 +1,31 @@
+# Decisions
+
+Choices not covered by the PRD, or where the PRD had to bend to the real data.
+
+## Phase 1: Data
+
+1. **Replay window is 05:00–19:00 IST on 3 Oct 2026, not 08:00–23:00.** Japan is 3.5h ahead of IST, so India's final day ran from about 02:40 IST (golf round 4) to 17:44 IST (last wrestling medallists report). 05:00 is just before the first archery quarter-final (05:30); golf is already live when the replay starts. The end was first agreed as 18:00, then moved to 19:00 because three scheduled evening sessions in Japan end after 18:00 IST: football 19:00, padel 18:45, volleyball 18:40.
+
+2. **Start table = final table − all 3 Oct medals − the 4 Oct equestrian medals.** The PRD says "final minus window medals". But two equestrian events on 4 Oct (QAT, UAE, KSA) came after the window, so they are subtracted too, kept in `data/medal_final.json → afterWindow`. `medal_final.json` is an extra file used only by `validate-data.ts`, to prove start + window + after-window = final. The top-10 order matches the published end-of-2-Oct tables; differences of 1–2 medals for some nations are explained in README "Data notes".
+
+3. **All nations are covered, so there is no "selected nations" fallback.** Every 3 Oct medal event (44) comes from Wikipedia's "Chronological summary of the 2026 Asian Games", checked against the official medallists PDFs where they exist.
+
+4. **End times (`endSource`).**
+   - `result_pdf` (21): the "Report Created" timestamp on the official Medallists PDF, converted JST → IST (−3:30).
+   - `news` (2): India's cricket final (13:32, Hindustan Times live blog "GOLD FOR INDIA!") and hockey final (17:18, first Indian Express report).
+   - `schedule` (21): the session's "Competition Ends" time on 3 Oct in the official Venue Opening Schedule (as of 28 Sep). Padel isn't listed there, so it uses the official Session Schedule (21 Sep), 10:00–22:15 JST. Where a discipline had two sessions that day and the PDF doesn't say which held the final, the later session is used (rhythmic gymnastics; volleyball, where Okazaki ends later than Komaki).
+   - `placeholder` (0): replay window end. Allowed by the schema, but no event currently needs it.
+
+5. **Start times.** For India events, the start is India's first scheduled bout or round that day (Indian Express schedule), except hockey, where the start was delayed to 15:40 (Mint live blog). Non-India events have `startIST = endIST`. They are instants for the medal table and don't appear in India's feed.
+
+6. **Snapshot `timeApprox`.** For archery and wrestling, `atIST` is the scheduled start of the *next* round (Indian Express schedule), when the result of the previous round was known, so `timeApprox: true`. Cricket and hockey snapshots use live-blog timestamps, so `timeApprox: false`.
+
+7. **Bronzes from semi-final-only events.** In sepak takraw and tennis, losing semi-finalists get bronze without a bronze match. Wikipedia marks these as decided on an earlier day, so they stay in the start table and the 3 Oct `result.bronze` is `[]`, with an explanatory `note`. This is what makes India's day come out at 5/2/2 (India's sepak takraw bronze came earlier) and Uzbekistan's at +1/+2/+2.
+
+8. **Schema additions** (beyond PRD §5.5): `endSource`, `snapshots[].timeApprox`, optional `resultSummary` (final-result text for India events), optional `note`. `source` may hold several URLs separated by `" ; "`. `Medal` records live inside files that carry a file-level `source`.
+
+9. **Featured events (6):** women's recurve (Kumkum), men's recurve, cricket, hockey, Aman FS 57kg, Antim WW 53kg. Women's golf is not featured: no timestamped in-round source was found, so it gets only `scheduled` and `final` states.
+
+10. **`lib/schema.ts` was written in Phase 1** because `validate-data.ts` needs the Zod schemas. It is covered by tests in Phase 2.
+
+11. **Toolchain:** Next.js 16.5 (create-next-app), Zod 4, Vitest 5, tsx. `@types/node` pinned to ^22 to satisfy Vitest's peer range.

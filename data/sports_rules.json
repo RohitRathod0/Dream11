@@ -1,0 +1,22 @@
+[
+  { "id": "archery", "name": "Archery", "source": "https://en.wikipedia.org/wiki/Archery_at_the_2026_Asian_Games" },
+  { "id": "beach-volleyball", "name": "Beach volleyball", "source": "https://en.wikipedia.org/wiki/Beach_volleyball_at_the_2026_Asian_Games" },
+  { "id": "breaking", "name": "Breaking", "source": "https://en.wikipedia.org/wiki/Breaking_at_the_2026_Asian_Games" },
+  { "id": "cricket", "name": "Cricket", "source": "https://en.wikipedia.org/wiki/Cricket_at_the_2026_Asian_Games" },
+  { "id": "football", "name": "Football", "source": "https://en.wikipedia.org/wiki/Football_at_the_2026_Asian_Games" },
+  { "id": "golf", "name": "Golf", "source": "https://en.wikipedia.org/wiki/Golf_at_the_2026_Asian_Games" },
+  { "id": "hockey", "name": "Hockey", "source": "https://en.wikipedia.org/wiki/Field_hockey_at_the_2026_Asian_Games" },
+  { "id": "ju-jitsu", "name": "Ju-jitsu", "source": "https://en.wikipedia.org/wiki/Ju-jitsu_at_the_2026_Asian_Games" },
+  { "id": "judo", "name": "Judo", "source": "https://en.wikipedia.org/wiki/Judo_at_the_2026_Asian_Games" },
+  { "id": "padel", "name": "Padel", "source": "https://en.wikipedia.org/wiki/Padel_at_the_2026_Asian_Games" },
+  { "id": "rhythmic-gymnastics", "name": "Rhythmic gymnastics", "source": "https://en.wikipedia.org/wiki/Gymnastics_at_the_2026_Asian_Games" },
+  { "id": "rugby-sevens", "name": "Rugby sevens", "source": "https://en.wikipedia.org/wiki/Rugby_sevens_at_the_2026_Asian_Games" },
+  { "id": "sailing", "name": "Sailing", "source": "https://en.wikipedia.org/wiki/Sailing_at_the_2026_Asian_Games" },
+  { "id": "sepak-takraw", "name": "Sepak takraw", "source": "https://en.wikipedia.org/wiki/Sepak_takraw_at_the_2026_Asian_Games" },
+  { "id": "softball", "name": "Softball", "source": "https://en.wikipedia.org/wiki/Softball_at_the_2026_Asian_Games" },
+  { "id": "sport-climbing", "name": "Sport climbing", "source": "https://en.wikipedia.org/wiki/Sport_climbing_at_the_2026_Asian_Games" },
+  { "id": "taekwondo", "name": "Taekwondo", "source": "https://en.wikipedia.org/wiki/Taekwondo_at_the_2026_Asian_Games" },
+  { "id": "tennis", "name": "Tennis", "source": "https://en.wikipedia.org/wiki/Tennis_at_the_2026_Asian_Games" },
+  { "id": "volleyball", "name": "Volleyball", "source": "https://en.wikipedia.org/wiki/Volleyball_at_the_2026_Asian_Games" },
+  { "id": "wrestling", "name": "Wrestling", "source": "https://en.wikipedia.org/wiki/Wrestling_at_the_2026_Asian_Games" }
+]

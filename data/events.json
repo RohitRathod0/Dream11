@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "arc-w-recurve-ind",
+    "sport": "archery",
+    "name": "Women's recurve individual",
+    "indiaAthletes": [
+      "Kumkum Anil Mohod"
+    ],
+    "startIST": "2026-10-03T05:30:00+05:30",
+    "endIST": "2026-10-03T07:35:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T06:30:00+05:30",
+        "summary": "Quarter-final: Kumkum Mohod beat world champion Kang Chaeyoung (KOR) 6-4 and is into the semi-finals.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T07:20:00+05:30",
+        "summary": "Semi-final: Kumkum beat Zhu Jingyi (CHN) 6-2, reaching the final and securing an LA 2028 quota for India. Final vs Oh Yejin (KOR).",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      }
+    ],
+    "result": {
+      "gold": "IND",
+      "silver": "KOR",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": "gold",
+    "resultSummary": "Kumkum Mohod beat Oh Yejin (KOR) in a shoot-off (10-8) after the final was tied 5-5. First Indian woman to win individual recurve gold at the Asian Games.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/ARCWRINDIVID----------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "arc-m-recurve-ind",
+    "sport": "archery",
+    "name": "Men's recurve individual",
+    "indiaAthletes": [
+      "Dhiraj Bommadevara",
+      "Neeraj Chauhan"
+    ],
+    "startIST": "2026-10-03T09:30:00+05:30",
+    "endIST": "2026-10-03T11:29:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T10:30:00+05:30",
+        "summary": "Quarter-final: Dhiraj Bommadevara beat Amirkhon Sadikov (UZB) 6-2. Semi-final next vs Lee Wooseok (KOR).",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T11:05:00+05:30",
+        "summary": "Semi-finals: Dhiraj lost 3-7 to Lee Wooseok (KOR); Neeraj Chauhan (who beat Lam Dorji of Bhutan 7-1 in the quarters) lost 1-7 to Junya Nakanishi (JPN). All-Indian bronze-medal match: Dhiraj vs Neeraj. No LA 2028 quota, which needed a place in the final.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      }
+    ],
+    "result": {
+      "gold": "KOR",
+      "silver": "JPN",
+      "bronze": [
+        "IND"
+      ]
+    },
+    "indiaOutcome": "bronze",
+    "resultSummary": "Neeraj Chauhan beat Dhiraj Bommadevara 6-4 in the bronze-medal match. Lee Wooseok (KOR) won gold.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/ARCMRINDIVID----------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "glf-w-ind",
+    "sport": "golf",
+    "name": "Women's individual stroke play",
+    "indiaAthletes": [
+      "Pranavi Urs",
+      "Aditi Ashok",
+      "Diksha Dagar"
+    ],
+    "startIST": "2026-10-03T03:13:00+05:30",
+    "endIST": "2026-10-03T09:57:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "IND",
+      "silver": "CHN",
+      "bronze": [
+        "SGP"
+      ]
+    },
+    "indiaOutcome": "gold",
+    "resultSummary": "Pranavi Urs won at 15-under 265, one shot clear, after a triple bogey on the 3rd hole wiped out her overnight lead. First Indian woman to win individual golf gold at the Asian Games. Aditi Ashok 14th, Diksha Dagar tied 23rd.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/GLFWSTROKE------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+  },
+  {
+    "id": "glf-w-team",
+    "sport": "golf",
+    "name": "Women's team",
+    "indiaAthletes": [
+      "Pranavi Urs",
+      "Aditi Ashok",
+      "Diksha Dagar"
+    ],
+    "startIST": "2026-10-03T02:40:00+05:30",
+    "endIST": "2026-10-03T09:58:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "CHN",
+      "silver": "IND",
+      "bronze": [
+        "TPE"
+      ]
+    },
+    "indiaOutcome": "silver",
+    "resultSummary": "India finished at 14-under 546, behind China (22-under 538). Chinese Taipei took bronze at 10-under 550.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/GLFWTEAM--------------------------.C92B_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "glf-m-ind",
+    "sport": "golf",
+    "name": "Men's individual stroke play",
+    "indiaAthletes": [
+      "Saptak Talwar",
+      "Veer Ahlawat",
+      "Yuvraj Sandhu"
+    ],
+    "startIST": "2026-10-03T05:51:00+05:30",
+    "endIST": "2026-10-03T14:28:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KOR",
+      "silver": "JPN",
+      "bronze": [
+        "THA"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Veer Ahlawat and Saptak Talwar finished tied 6th at 9-under 271; Yuvraj Sandhu tied 24th. Kim Joohyung (KOR) won gold.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/GLFMSTROKE------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "glf-m-team",
+    "sport": "golf",
+    "name": "Men's team",
+    "indiaAthletes": [
+      "Saptak Talwar",
+      "Veer Ahlawat",
+      "Yuvraj Sandhu"
+    ],
+    "startIST": "2026-10-03T04:45:00+05:30",
+    "endIST": "2026-10-03T13:43:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "CHN",
+      "silver": "KOR",
+      "bronze": [
+        "JPN"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "India finished 6th at 18-under 542.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/GLFMTEAM--------------------------.C92B_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "ckt-m",
+    "sport": "cricket",
+    "name": "Men's cricket final: India vs Pakistan",
+    "indiaAthletes": [
+      "India men's cricket team"
+    ],
+    "startIST": "2026-10-03T10:00:00+05:30",
+    "endIST": "2026-10-03T13:32:00+05:30",
+    "endSource": "news",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T10:14:00+05:30",
+        "summary": "India batting first. Vaibhav Sooryavanshi out for 15 off 9 balls; India 28/1 in the 3rd over.",
+        "timeApprox": false,
+        "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+      },
+      {
+        "atIST": "2026-10-03T10:44:00+05:30",
+        "summary": "Abhishek Sharma stumped for 61 off 28 balls with seven sixes, after India reached 81/2 at the end of the powerplay.",
+        "timeApprox": false,
+        "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+      },
+      {
+        "atIST": "2026-10-03T11:42:00+05:30",
+        "summary": "India finish on 211/6 in 20 overs, with 74 runs off the last five. Tilak Varma 51* off 22. Pakistan need 212 to win.",
+        "timeApprox": false,
+        "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+      },
+      {
+        "atIST": "2026-10-03T12:26:00+05:30",
+        "summary": "Maaz Sadaqat out: Pakistan lose a third early wicket and slip to 39/3 chasing 212.",
+        "timeApprox": false,
+        "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.bbc.com/sport/cricket/articles/c64g1dpgg247o"
+      },
+      {
+        "atIST": "2026-10-03T12:56:00+05:30",
+        "summary": "Hasan Nawaz's rapid fifty (off 28 balls) keeps Pakistan's chase alive and sets up a tense finish.",
+        "timeApprox": false,
+        "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+      }
+    ],
+    "result": {
+      "gold": "IND",
+      "silver": "PAK",
+      "bronze": [
+        "SRI"
+      ]
+    },
+    "indiaOutcome": "gold",
+    "resultSummary": "India 211/6 beat Pakistan 192/6 by 19 runs, despite Hasan Nawaz's 96 off 51. Back-to-back Asian Games gold. Sri Lanka beat Bangladesh for bronze earlier in the day.",
+    "source": "https://www.hindustantimes.com/cricket/ind-vs-pak-live-cricket-score-india-vs-pakistan-asian-games-2026-final-gold-medal-match-today-3-october-latest-scorecard-101790986653703-page-2.html ; https://www.bbc.com/sport/cricket/articles/c64g1dpgg247o ; https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games"
+  },
+  {
+    "id": "hoc-m",
+    "sport": "hockey",
+    "name": "Men's hockey final: India vs Malaysia",
+    "indiaAthletes": [
+      "India men's hockey team"
+    ],
+    "startIST": "2026-10-03T15:40:00+05:30",
+    "endIST": "2026-10-03T17:18:00+05:30",
+    "endSource": "news",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T15:47:00+05:30",
+        "summary": "11th minute: Harmanpreet Singh converts a penalty corner. India 1-0 Malaysia.",
+        "timeApprox": false,
+        "source": "https://www.livemint.com/sports/news/india-vs-malaysia-hockey-live-score-asian-games-2026-mens-hockey-final-harmanpreet-marhan-jalil-live-updates-11791013139340.html"
+      },
+      {
+        "atIST": "2026-10-03T15:53:00+05:30",
+        "summary": "14th minute: Shello Silverius equalises for Malaysia. India 1-1 Malaysia.",
+        "timeApprox": false,
+        "source": "https://www.livemint.com/sports/news/india-vs-malaysia-hockey-live-score-asian-games-2026-mens-hockey-final-harmanpreet-marhan-jalil-live-updates-11791013139340.html"
+      }
+    ],
+    "result": {
+      "gold": "IND",
+      "silver": "MAS",
+      "bronze": [
+        "PAK"
+      ]
+    },
+    "indiaOutcome": "gold",
+    "resultSummary": "India beat Malaysia 5-1 (Harmanpreet Singh 11', 57'; Jugraj Singh 23'; Hardik Singh 42'; Shilanand Lakra 54') to defend the title and qualify for LA 2028. Pakistan beat South Korea 5-3 for bronze earlier in the day.",
+    "source": "https://indianexpress.com/article/sports/india-mens-hockey-gold-asian-games-malaysia-final-defend-title-10905216/ ; https://www.livemint.com/sports/news/india-vs-malaysia-hockey-live-score-asian-games-2026-mens-hockey-final-harmanpreet-marhan-jalil-live-updates-11791013139340.html ; https://www.cnbctv18.com/sports/india-beat-malaysia-5-1-to-defend-asian-games-mens-hockey-gold-qualify-for-la-olympics-20003932.htm"
+  },
+  {
+    "id": "wre-m-fs57",
+    "sport": "wrestling",
+    "name": "Men's freestyle 57kg",
+    "indiaAthletes": [
+      "Aman Sehrawat"
+    ],
+    "startIST": "2026-10-03T08:29:00+05:30",
+    "endIST": "2026-10-03T15:12:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T09:20:00+05:30",
+        "summary": "Pre-quarter-final: Aman Sehrawat trailed Yamato Ogawa (JPN) 9-8 at the break, then scored 12 unanswered points to win 20-9.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T09:44:00+05:30",
+        "summary": "Quarter-final: Aman beat Nurdanat Aitanov (KAZ) 12-1 by technical superiority.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T14:44:00+05:30",
+        "summary": "Semi-final: Aman came back from 2-6 down to beat Aiaal Belolyubskii (TJK) 14-8. Final vs North Korea's world champion Han Chong Song.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      }
+    ],
+    "result": {
+      "gold": "IND",
+      "silver": "PRK",
+      "bronze": [
+        "CHN",
+        "TJK"
+      ]
+    },
+    "indiaOutcome": "gold",
+    "resultSummary": "Aman Sehrawat beat Han Chong Song (PRK) 11-7 in the final, after leading 4-1 at the break and losing the lead in the second period.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/WREMFS57KG------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "wre-m-fs74",
+    "sport": "wrestling",
+    "name": "Men's freestyle 74kg",
+    "indiaAthletes": [
+      "Sagar Jaglan"
+    ],
+    "startIST": "2026-10-03T07:23:00+05:30",
+    "endIST": "2026-10-03T15:42:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "IRI",
+      "silver": "JPN",
+      "bronze": [
+        "TJK",
+        "KAZ"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Sagar Jaglan beat Olympic champion Razambek Zhamalov (UZB) 7-3 in the repechage but lost the bronze bout by fall to Nurkozha Kaipanov (KAZ).",
+    "source": "https://results.asiangames2026.org/ag2026/reports/WREMFS74KG------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "wre-m-fs97",
+    "sport": "wrestling",
+    "name": "Men's freestyle 97kg",
+    "indiaAthletes": [
+      "Deepak Punia"
+    ],
+    "startIST": "2026-10-03T07:25:00+05:30",
+    "endIST": "2026-10-03T16:22:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "IRI",
+      "silver": "UZB",
+      "bronze": [
+        "IND",
+        "JPN"
+      ]
+    },
+    "indiaOutcome": "bronze",
+    "resultSummary": "Deepak Punia lost the semi-final 8-9 to Sherzod Poyonov (UZB), then beat Gankhuyag Ganbaatar (MGL) 2-1 for bronze.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/WREMFS97KG------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "wre-w-53",
+    "sport": "wrestling",
+    "name": "Women's freestyle 53kg",
+    "indiaAthletes": [
+      "Antim Panghal"
+    ],
+    "startIST": "2026-10-03T08:08:00+05:30",
+    "endIST": "2026-10-03T17:05:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": true,
+    "snapshots": [
+      {
+        "atIST": "2026-10-03T09:11:00+05:30",
+        "summary": "Pre-quarter-final: Antim Panghal beat Shugyla Omirbek (KAZ) 9-0.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T09:43:00+05:30",
+        "summary": "Quarter-final: Antim built an 8-0 lead and pinned Sakibjamal Esbosynova (UZB).",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      },
+      {
+        "atIST": "2026-10-03T16:02:00+05:30",
+        "summary": "Semi-final: Antim beat Zhang Jin (CHN) 6-1. Final vs Japan's Moe Kiyooka.",
+        "timeApprox": true,
+        "source": "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://indianexpress.com/article/sports/asian-games-day-15-india-schedule-october-3-live-updates-medal-events-10904402/"
+      }
+    ],
+    "result": {
+      "gold": "JPN",
+      "silver": "IND",
+      "bronze": [
+        "CHN",
+        "MGL"
+      ]
+    },
+    "indiaOutcome": "silver",
+    "resultSummary": "Antim Panghal lost the final 1-9 to Moe Kiyooka (JPN) and took silver, after bronze at Hangzhou 2023.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/WREWWR53KG------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "wre-w-57",
+    "sport": "wrestling",
+    "name": "Women's freestyle 57kg",
+    "indiaAthletes": [
+      "Manisha Bhanwala"
+    ],
+    "startIST": "2026-10-03T07:53:00+05:30",
+    "endIST": "2026-10-03T17:44:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "CHN",
+      "silver": "PRK",
+      "bronze": [
+        "KAZ",
+        "JPN"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Manisha Bhanwala beat Youngjin Kwon (KOR) 8-0, then lost 0-3 to Akari Fujinami (JPN) in the quarter-finals. No repechage after Fujinami lost her semi-final.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/WREWWR57KG------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "tkw-w-57",
+    "sport": "taekwondo",
+    "name": "Women's -57kg",
+    "indiaAthletes": [
+      "Kashish Malik"
+    ],
+    "startIST": "2026-10-03T05:42:00+05:30",
+    "endIST": "2026-10-03T13:29:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JOR",
+      "silver": "CHN",
+      "bronze": [
+        "TPE",
+        "THA"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Kashish Malik lost 0-2 in the round of 16 to Olympic champion Kim Yujin (KOR).",
+    "source": "https://results.asiangames2026.org/ag2026/reports/TKWW57KG--------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "tkw-w-o67",
+    "sport": "taekwondo",
+    "name": "Women's +67kg",
+    "indiaAthletes": [
+      "Jyoti Yadav"
+    ],
+    "startIST": "2026-10-03T06:30:00+05:30",
+    "endIST": "2026-10-03T13:57:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KOR",
+      "silver": "CHN",
+      "bronze": [
+        "IRI",
+        "UZB"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Jyoti Yadav lost 0-2 in the round of 16 to Kannaluck Chuenchooklin (THA).",
+    "source": "https://results.asiangames2026.org/ag2026/reports/TKWWO67KG-------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3"
+  },
+  {
+    "id": "sal-girls-dinghy",
+    "sport": "sailing",
+    "name": "Girls' dinghy (ILCA 4)",
+    "indiaAthletes": [
+      "Mahi Verma"
+    ],
+    "startIST": "2026-10-03T07:10:00+05:30",
+    "endIST": "2026-10-03T13:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "THA",
+      "silver": "HKG",
+      "bronze": [
+        "KOR"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "Mahi Verma finished 8th overall after 12 races.",
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.SALWILCA4-------------------------.C92A_1_0.pdf ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "vvo-m",
+    "sport": "volleyball",
+    "name": "Men's volleyball",
+    "indiaAthletes": [
+      "India men's volleyball team"
+    ],
+    "startIST": "2026-10-03T09:30:00+05:30",
+    "endIST": "2026-10-03T18:40:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "IRI",
+      "silver": "JPN",
+      "bronze": [
+        "PAK"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "India finished 6th after losing a five-set classification match to Thailand (25-19, 17-25, 25-21, 17-25, 17-15).",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "ru7-w",
+    "sport": "rugby-sevens",
+    "name": "Women's rugby sevens",
+    "indiaAthletes": [
+      "India women's rugby sevens team"
+    ],
+    "startIST": "2026-10-03T06:20:00+05:30",
+    "endIST": "2026-10-03T17:16:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "CHN",
+      "bronze": [
+        "HKG"
+      ]
+    },
+    "indiaOutcome": "none",
+    "resultSummary": "India beat Singapore 22-5, then lost 0-20 to Kazakhstan in the 5th-place match to finish 6th.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3 ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "vbv-m",
+    "sport": "beach-volleyball",
+    "name": "Men's beach volleyball",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T10:39:00+05:30",
+    "endIST": "2026-10-03T10:39:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "QAT",
+      "silver": "INA",
+      "bronze": [
+        "JPN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/VBVMTEAM2-------------------------.C92B_1_0.pdf"
+  },
+  {
+    "id": "bkg-w",
+    "sport": "breaking",
+    "name": "B-Girls",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:52:00+05:30",
+    "endIST": "2026-10-03T13:52:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "CHN",
+      "silver": "JPN",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.BKGWINDIVID-----------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "bkg-m",
+    "sport": "breaking",
+    "name": "B-Boys",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T14:02:00+05:30",
+    "endIST": "2026-10-03T14:02:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "KOR",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.BKGMINDIVID-----------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "jji-m-85",
+    "sport": "ju-jitsu",
+    "name": "Men's -85kg",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T09:54:00+05:30",
+    "endIST": "2026-10-03T09:54:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KSA",
+      "silver": "KAZ",
+      "bronze": [
+        "KOR",
+        "KGZ"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/JJIM85KG--------------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "jji-w-63",
+    "sport": "ju-jitsu",
+    "name": "Women's -63kg",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T10:22:00+05:30",
+    "endIST": "2026-10-03T10:22:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "THA",
+      "silver": "PHI",
+      "bronze": [
+        "MGL",
+        "KAZ"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/JJIW63KG--------------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "jud-x-team",
+    "sport": "judo",
+    "name": "Mixed team",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:37:00+05:30",
+    "endIST": "2026-10-03T17:37:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "KAZ",
+      "bronze": [
+        "CHN",
+        "UZB"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/JUDXTEAM6-------------------------.C92B_1_0.pdf"
+  },
+  {
+    "id": "tkw-m-68",
+    "sport": "taekwondo",
+    "name": "Men's -68kg",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:41:00+05:30",
+    "endIST": "2026-10-03T13:41:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "THA",
+      "silver": "IRI",
+      "bronze": [
+        "JOR",
+        "KOR"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/TKWM68KG--------------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "tkw-m-o80",
+    "sport": "taekwondo",
+    "name": "Men's +80kg",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T14:08:00+05:30",
+    "endIST": "2026-10-03T14:08:00+05:30",
+    "endSource": "result_pdf",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "IRI",
+      "silver": "UZB",
+      "bronze": [
+        "JOR",
+        "KOR"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/TKWMO80KG-------------------------.C92A_1_0.pdf"
+  },
+  {
+    "id": "fbl-m",
+    "sport": "football",
+    "name": "Men's football",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T19:00:00+05:30",
+    "endIST": "2026-10-03T19:00:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KOR",
+      "silver": "JPN",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "gry-w-ind-aa",
+    "sport": "rhythmic-gymnastics",
+    "name": "Individual all-around",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:30:00+05:30",
+    "endIST": "2026-10-03T17:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "UZB",
+      "silver": "CHN",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "gry-w-group-aa",
+    "sport": "rhythmic-gymnastics",
+    "name": "Group all-around",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:30:00+05:30",
+    "endIST": "2026-10-03T17:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "CHN",
+      "silver": "JPN",
+      "bronze": [
+        "KAZ"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "pdl-w",
+    "sport": "padel",
+    "name": "Women's pairs",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T18:45:00+05:30",
+    "endIST": "2026-10-03T18:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "INA",
+      "bronze": [
+        "INA"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/%E5%88%A5%E7%B4%992%EF%BC%9A%E7%AC%AC20%E5%9B%9E%E3%82%A2%E3%82%B8%E3%82%A2%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A2026%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB_9%E6%9C%8821%E6%97%A5.pdf"
+  },
+  {
+    "id": "pdl-m",
+    "sport": "padel",
+    "name": "Men's pairs",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T18:45:00+05:30",
+    "endIST": "2026-10-03T18:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "QAT",
+      "silver": "MAS",
+      "bronze": [
+        "IRI"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/%E5%88%A5%E7%B4%992%EF%BC%9A%E7%AC%AC20%E5%9B%9E%E3%82%A2%E3%82%B8%E3%82%A2%E7%AB%B6%E6%8A%80%E5%A4%A7%E4%BC%9A2026%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB_9%E6%9C%8821%E6%97%A5.pdf"
+  },
+  {
+    "id": "ru7-m",
+    "sport": "rugby-sevens",
+    "name": "Men's rugby sevens",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:16:00+05:30",
+    "endIST": "2026-10-03T17:16:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "HKG",
+      "silver": "CHN",
+      "bronze": [
+        "JPN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "sal-girls-windsurf",
+    "sport": "sailing",
+    "name": "Girls' windsurfing",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:45:00+05:30",
+    "endIST": "2026-10-03T13:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "HKG",
+      "silver": "JPN",
+      "bronze": [
+        "THA"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.SALWIQFOIL-Y----------------------.C92A_1_0.pdf ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "sal-boys-windsurf",
+    "sport": "sailing",
+    "name": "Boys' windsurfing",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:45:00+05:30",
+    "endIST": "2026-10-03T13:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "HKG",
+      "silver": "JPN",
+      "bronze": [
+        "SGP"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.SALMIQFOIL-Y----------------------.C92A_1_0.pdf ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "sal-boys-dinghy",
+    "sport": "sailing",
+    "name": "Boys' dinghy",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:45:00+05:30",
+    "endIST": "2026-10-03T13:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KOR",
+      "silver": "SGP",
+      "bronze": [
+        "HKG"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.SALMILCA4-------------------------.C92A_1_0.pdf ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "sal-youth-mixed-dinghy",
+    "sport": "sailing",
+    "name": "Youth mixed dinghy",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:45:00+05:30",
+    "endIST": "2026-10-03T13:45:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "THA",
+      "bronze": [
+        "KOR"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://results.asiangames2026.org/ag2026/reports/ENG.SALX420---------------------------.C92B_1_0.pdf ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "spk-w-quadrant",
+    "sport": "sepak-takraw",
+    "name": "Women's quadrant",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T09:25:00+05:30",
+    "endIST": "2026-10-03T09:25:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "VIE",
+      "silver": "THA",
+      "bronze": []
+    },
+    "indiaOutcome": null,
+    "note": "Bronzes (JPN, INA) were decided in semi-finals before 3 Oct and are already in the start table.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "spk-m-quadrant",
+    "sport": "sepak-takraw",
+    "name": "Men's quadrant",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T09:25:00+05:30",
+    "endIST": "2026-10-03T09:25:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "INA",
+      "bronze": []
+    },
+    "indiaOutcome": null,
+    "note": "Bronzes (IND, MYA) were decided in semi-finals before 3 Oct and are already in the start table.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "clb-w-lead",
+    "sport": "sport-climbing",
+    "name": "Women's lead",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:05:00+05:30",
+    "endIST": "2026-10-03T17:05:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "KOR",
+      "silver": "JPN",
+      "bronze": [
+        "CHN"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "clb-m-lead",
+    "sport": "sport-climbing",
+    "name": "Men's lead",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:05:00+05:30",
+    "endIST": "2026-10-03T17:05:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "JPN",
+      "bronze": [
+        "KOR"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "sbl-w",
+    "sport": "softball",
+    "name": "Women's softball",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T13:30:00+05:30",
+    "endIST": "2026-10-03T13:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "CHN",
+      "bronze": [
+        "TPE"
+      ]
+    },
+    "indiaOutcome": null,
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "ten-m-singles",
+    "sport": "tennis",
+    "name": "Men's singles",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:30:00+05:30",
+    "endIST": "2026-10-03T17:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "HKG",
+      "silver": "CHN",
+      "bronze": []
+    },
+    "indiaOutcome": null,
+    "note": "Bronzes (UZB, JPN) were decided in semi-finals before 3 Oct and are already in the start table.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "ten-w-doubles",
+    "sport": "tennis",
+    "name": "Women's doubles",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:30:00+05:30",
+    "endIST": "2026-10-03T17:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "TPE",
+      "silver": "TPE",
+      "bronze": []
+    },
+    "indiaOutcome": null,
+    "note": "Bronzes (HKG, KAZ) were decided in semi-finals before 3 Oct and are already in the start table.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  },
+  {
+    "id": "ten-x-doubles",
+    "sport": "tennis",
+    "name": "Mixed doubles",
+    "indiaAthletes": [],
+    "startIST": "2026-10-03T17:30:00+05:30",
+    "endIST": "2026-10-03T17:30:00+05:30",
+    "endSource": "schedule",
+    "isMedalEvent": true,
+    "featured": false,
+    "snapshots": [],
+    "result": {
+      "gold": "JPN",
+      "silver": "JPN",
+      "bronze": []
+    },
+    "indiaOutcome": null,
+    "note": "Bronzes (CHN, TPE) were decided in semi-finals before 3 Oct and are already in the start table.",
+    "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games ; https://www.aichi-nagoya2026.org/wp-content/uploads/2026/09/AG_Venue-Opening-Schedule_en_0928.pdf"
+  }
+]

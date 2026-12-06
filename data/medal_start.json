@@ -1,0 +1,286 @@
+{
+  "note": "Medal table at replay start (05:00 IST, 3 Oct 2026). Derived: final table (medal_final.json) minus every medal in events.json minus the 4 Oct equestrian medals. Not copied from a mid-Games snapshot; see DECISIONS.md.",
+  "source": "https://www.outlookindia.com/sports/others/india-final-medal-tally-asian-games-2026-fourth-place-standings-gold-silver-bronze-count-aichi-nagoya ; https://khelnow.com/asian-games/final-medal-tally-asian-games-202610 ; https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games",
+  "table": [
+    {
+      "country": "China",
+      "code": "CHN",
+      "gold": 164,
+      "silver": 81,
+      "bronze": 74
+    },
+    {
+      "country": "Japan",
+      "code": "JPN",
+      "gold": 73,
+      "silver": 83,
+      "bronze": 86
+    },
+    {
+      "country": "South Korea",
+      "code": "KOR",
+      "gold": 33,
+      "silver": 40,
+      "bronze": 62
+    },
+    {
+      "country": "India",
+      "code": "IND",
+      "gold": 16,
+      "silver": 25,
+      "bronze": 35
+    },
+    {
+      "country": "Uzbekistan",
+      "code": "UZB",
+      "gold": 20,
+      "silver": 23,
+      "bronze": 22
+    },
+    {
+      "country": "Iran",
+      "code": "IRI",
+      "gold": 15,
+      "silver": 17,
+      "bronze": 13
+    },
+    {
+      "country": "Thailand",
+      "code": "THA",
+      "gold": 15,
+      "silver": 11,
+      "bronze": 18
+    },
+    {
+      "country": "Kazakhstan",
+      "code": "KAZ",
+      "gold": 12,
+      "silver": 22,
+      "bronze": 44
+    },
+    {
+      "country": "Hong Kong, China",
+      "code": "HKG",
+      "gold": 7,
+      "silver": 18,
+      "bronze": 22
+    },
+    {
+      "country": "Bahrain",
+      "code": "BRN",
+      "gold": 11,
+      "silver": 5,
+      "bronze": 6
+    },
+    {
+      "country": "Malaysia",
+      "code": "MAS",
+      "gold": 9,
+      "silver": 5,
+      "bronze": 16
+    },
+    {
+      "country": "North Korea",
+      "code": "PRK",
+      "gold": 7,
+      "silver": 11,
+      "bronze": 9
+    },
+    {
+      "country": "United Arab Emirates",
+      "code": "UAE",
+      "gold": 7,
+      "silver": 4,
+      "bronze": 1
+    },
+    {
+      "country": "Qatar",
+      "code": "QAT",
+      "gold": 3,
+      "silver": 6,
+      "bronze": 5
+    },
+    {
+      "country": "Chinese Taipei",
+      "code": "TPE",
+      "gold": 4,
+      "silver": 16,
+      "bronze": 30
+    },
+    {
+      "country": "Indonesia",
+      "code": "INA",
+      "gold": 5,
+      "silver": 8,
+      "bronze": 22
+    },
+    {
+      "country": "Philippines",
+      "code": "PHI",
+      "gold": 4,
+      "silver": 8,
+      "bronze": 16
+    },
+    {
+      "country": "Saudi Arabia",
+      "code": "KSA",
+      "gold": 2,
+      "silver": 2,
+      "bronze": 9
+    },
+    {
+      "country": "Kuwait",
+      "code": "KUW",
+      "gold": 4,
+      "silver": 1,
+      "bronze": 4
+    },
+    {
+      "country": "Vietnam",
+      "code": "VIE",
+      "gold": 2,
+      "silver": 3,
+      "bronze": 19
+    },
+    {
+      "country": "Singapore",
+      "code": "SGP",
+      "gold": 2,
+      "silver": 8,
+      "bronze": 5
+    },
+    {
+      "country": "Tajikistan",
+      "code": "TJK",
+      "gold": 2,
+      "silver": 5,
+      "bronze": 7
+    },
+    {
+      "country": "Jordan",
+      "code": "JOR",
+      "gold": 1,
+      "silver": 3,
+      "bronze": 4
+    },
+    {
+      "country": "Myanmar",
+      "code": "MYA",
+      "gold": 2,
+      "silver": 1,
+      "bronze": 2
+    },
+    {
+      "country": "Macao, China",
+      "code": "MAC",
+      "gold": 1,
+      "silver": 4,
+      "bronze": 1
+    },
+    {
+      "country": "Kyrgyzstan",
+      "code": "KGZ",
+      "gold": 1,
+      "silver": 3,
+      "bronze": 9
+    },
+    {
+      "country": "Mongolia",
+      "code": "MGL",
+      "gold": 1,
+      "silver": 1,
+      "bronze": 11
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "SRI",
+      "gold": 1,
+      "silver": 1,
+      "bronze": 0
+    },
+    {
+      "country": "Pakistan",
+      "code": "PAK",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 6
+    },
+    {
+      "country": "Iraq",
+      "code": "IRQ",
+      "gold": 0,
+      "silver": 2,
+      "bronze": 3
+    },
+    {
+      "country": "Turkmenistan",
+      "code": "TKM",
+      "gold": 0,
+      "silver": 2,
+      "bronze": 0
+    },
+    {
+      "country": "Afghanistan",
+      "code": "AFG",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 2
+    },
+    {
+      "country": "Lebanon",
+      "code": "LBN",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 2
+    },
+    {
+      "country": "Oman",
+      "code": "OMA",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1
+    },
+    {
+      "country": "Cambodia",
+      "code": "CAM",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 4
+    },
+    {
+      "country": "Nepal",
+      "code": "NEP",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 2
+    },
+    {
+      "country": "Bangladesh",
+      "code": "BAN",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1
+    },
+    {
+      "country": "Brunei Darussalam",
+      "code": "BRU",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1
+    },
+    {
+      "country": "Laos",
+      "code": "LAO",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1
+    },
+    {
+      "country": "Syria",
+      "code": "SYR",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1
+    }
+  ]
+}

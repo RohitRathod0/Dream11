@@ -1,0 +1,58 @@
+{
+  "note": "Final medal table of the Games (after the last medals on 4 Oct 2026). Used only by scripts/validate-data.ts to check medal_start.json + replay-window medals + afterWindow medals = this table.",
+  "source": "https://www.outlookindia.com/sports/others/india-final-medal-tally-asian-games-2026-fourth-place-standings-gold-silver-bronze-count-aichi-nagoya ; https://khelnow.com/asian-games/final-medal-tally-asian-games-202610",
+  "table": [
+    { "country": "China", "code": "CHN", "gold": 169, "silver": 89, "bronze": 83 },
+    { "country": "Japan", "code": "JPN", "gold": 83, "silver": 95, "bronze": 91 },
+    { "country": "South Korea", "code": "KOR", "gold": 39, "silver": 43, "bronze": 68 },
+    { "country": "India", "code": "IND", "gold": 21, "silver": 27, "bronze": 37 },
+    { "country": "Uzbekistan", "code": "UZB", "gold": 21, "silver": 25, "bronze": 24 },
+    { "country": "Iran", "code": "IRI", "gold": 19, "silver": 18, "bronze": 15 },
+    { "country": "Thailand", "code": "THA", "gold": 18, "silver": 13, "bronze": 21 },
+    { "country": "Kazakhstan", "code": "KAZ", "gold": 12, "silver": 24, "bronze": 48 },
+    { "country": "Hong Kong, China", "code": "HKG", "gold": 11, "silver": 19, "bronze": 24 },
+    { "country": "Bahrain", "code": "BRN", "gold": 11, "silver": 5, "bronze": 6 },
+    { "country": "Malaysia", "code": "MAS", "gold": 9, "silver": 7, "bronze": 16 },
+    { "country": "North Korea", "code": "PRK", "gold": 7, "silver": 13, "bronze": 9 },
+    { "country": "United Arab Emirates", "code": "UAE", "gold": 7, "silver": 5, "bronze": 1 },
+    { "country": "Qatar", "code": "QAT", "gold": 6, "silver": 6, "bronze": 6 },
+    { "country": "Chinese Taipei", "code": "TPE", "gold": 5, "silver": 17, "bronze": 33 },
+    { "country": "Indonesia", "code": "INA", "gold": 5, "silver": 11, "bronze": 23 },
+    { "country": "Philippines", "code": "PHI", "gold": 4, "silver": 9, "bronze": 16 },
+    { "country": "Saudi Arabia", "code": "KSA", "gold": 4, "silver": 3, "bronze": 10 },
+    { "country": "Kuwait", "code": "KUW", "gold": 4, "silver": 1, "bronze": 4 },
+    { "country": "Vietnam", "code": "VIE", "gold": 3, "silver": 3, "bronze": 19 },
+    { "country": "Singapore", "code": "SGP", "gold": 2, "silver": 9, "bronze": 7 },
+    { "country": "Tajikistan", "code": "TJK", "gold": 2, "silver": 5, "bronze": 9 },
+    { "country": "Jordan", "code": "JOR", "gold": 2, "silver": 3, "bronze": 6 },
+    { "country": "Myanmar", "code": "MYA", "gold": 2, "silver": 1, "bronze": 2 },
+    { "country": "Macao, China", "code": "MAC", "gold": 1, "silver": 4, "bronze": 1 },
+    { "country": "Kyrgyzstan", "code": "KGZ", "gold": 1, "silver": 3, "bronze": 10 },
+    { "country": "Mongolia", "code": "MGL", "gold": 1, "silver": 1, "bronze": 13 },
+    { "country": "Sri Lanka", "code": "SRI", "gold": 1, "silver": 1, "bronze": 1 },
+    { "country": "Pakistan", "code": "PAK", "gold": 0, "silver": 2, "bronze": 8 },
+    { "country": "Iraq", "code": "IRQ", "gold": 0, "silver": 2, "bronze": 3 },
+    { "country": "Turkmenistan", "code": "TKM", "gold": 0, "silver": 2, "bronze": 0 },
+    { "country": "Afghanistan", "code": "AFG", "gold": 0, "silver": 1, "bronze": 2 },
+    { "country": "Lebanon", "code": "LBN", "gold": 0, "silver": 1, "bronze": 2 },
+    { "country": "Oman", "code": "OMA", "gold": 0, "silver": 1, "bronze": 1 },
+    { "country": "Cambodia", "code": "CAM", "gold": 0, "silver": 0, "bronze": 4 },
+    { "country": "Nepal", "code": "NEP", "gold": 0, "silver": 0, "bronze": 2 },
+    { "country": "Bangladesh", "code": "BAN", "gold": 0, "silver": 0, "bronze": 1 },
+    { "country": "Brunei Darussalam", "code": "BRU", "gold": 0, "silver": 0, "bronze": 1 },
+    { "country": "Laos", "code": "LAO", "gold": 0, "silver": 0, "bronze": 1 },
+    { "country": "Syria", "code": "SYR", "gold": 0, "silver": 0, "bronze": 1 }
+  ],
+  "afterWindow": [
+    {
+      "name": "Equestrian jumping, individual competition A (4 Oct)",
+      "result": { "gold": "QAT", "silver": "UAE", "bronze": ["KSA"] },
+      "source": "https://khelnow.com/asian-games/final-medal-tally-asian-games-202610 ; https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games"
+    },
+    {
+      "name": "Equestrian jumping, individual competition B (4 Oct)",
+      "result": { "gold": "KSA", "silver": "KSA", "bronze": ["QAT"] },
+      "source": "https://khelnow.com/asian-games/final-medal-tally-asian-games-202610 ; https://en.wikipedia.org/wiki/Chronological_summary_of_the_2026_Asian_Games"
+    }
+  ]
+}
