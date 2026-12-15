@@ -44,6 +44,7 @@ Everything except **Ask** works with no API keys. The AI text for F4–F6 is rea
 |---|---|
 | `GEMINI_API_KEY` | primary model (default `gemini-3.8-flash`, override with `GEMINI_MODEL`) |
 | `GROQ_API_KEY` | fallback model (default `openai/gpt-oss-120b`, override with `GROQ_MODEL`) |
+| `CRICAPI_KEY` | **Live now** tab: India's current cricket matches from CricAPI (cricketdata.org, free key) |
 
 Set them as environment variables in your shell or in the Vercel project settings. Never put them in a file in the repo. They are read only by server code: `scripts/precompute.ts` and `app/api/ask/route.ts`.
 
@@ -60,6 +61,10 @@ Each entry stores a hash of its prompt, so re-running redoes only what is missin
 ### Deploy (Vercel)
 
 Import the GitHub repo in Vercel (framework: Next.js, default settings). Set **Node.js Version** to 26.x, and add `GEMINI_API_KEY` / `GROQ_API_KEY` under Environment Variables for the Ask box.
+
+## Live now tab
+
+India's current cricket matches from the CricAPI `currentMatches` feed (`lib/live/cricapi.ts`), filtered to India sides (men, women, A, U19). The feed is cached for 2 minutes per server, so visitors don't spend the daily quota (`lib/live/service.ts`). Live matches get an AI "What's needed" line, generated once per score change and cached; scores never wait on the AI. Ask works on the live matches too (`/api/live/ask`). Without `CRICAPI_KEY` the tab says the feed isn't set up, and the Asian Games replay works as before.
 
 ## AI design
 

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import AskBox from "@/components/AskBox";
 import CatchUpSheet from "@/components/CatchUpSheet";
+import LiveView from "@/components/LiveView";
 import MatchSheet from "@/components/MatchSheet";
 import MedalTable, { IndiaStrip } from "@/components/MedalTable";
 import NowNextFeed from "@/components/NowNextFeed";
@@ -16,7 +17,37 @@ import { events } from "@/lib/schema";
 const TICK_MS = 250;
 type Open = null | "catchup" | "ask" | { rules: string } | { match: string };
 
+type Mode = "live" | "replay";
+
+// Two modes: Live (India's cricket matches from a live feed) and the Asian Games replay.
 export default function Home() {
+  const [mode, setMode] = useState<Mode>("live");
+  return (
+    <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-32">
+      <div className="flex gap-1 border-b border-line bg-ink px-5 py-2" role="tablist" aria-label="Mode">
+        {(
+          [
+            ["live", "Live now"],
+            ["replay", "Asian Games replay"],
+          ] as const
+        ).map(([m, label]) => (
+          <button
+            key={m}
+            role="tab"
+            aria-selected={mode === m}
+            onClick={() => setMode(m)}
+            className={`h-9 flex-1 rounded-xl text-sm font-semibold ${mode === m ? "bg-panel text-white" : "text-muted"}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      {mode === "live" ? <LiveView /> : <Replay />}
+    </div>
+  );
+}
+
+function Replay() {
   const [t, setT] = useState(REPLAY_START);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState<Speed>(60);
@@ -44,7 +75,7 @@ export default function Home() {
   const matchEvent = open && typeof open === "object" && "match" in open ? events.find((e) => e.id === open.match) : undefined;
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-[430px] pb-32">
+    <>
       <ReplayBar t={t} playing={running} speed={speed} moments={medalMoments(feed)} onSeek={setT} onTogglePlay={togglePlay} onSpeed={setSpeed} />
       <main>
         <IndiaStrip table={table} t={t} />
@@ -68,6 +99,6 @@ export default function Home() {
       {open === "ask" && <AskBox t={t} onClose={() => setOpen(null)} />}
       {open && typeof open === "object" && "rules" in open && <RulesSheet sport={open.rules} onClose={() => setOpen(null)} />}
       {matchEvent && <MatchSheet view={viewAt(matchEvent, t)} t={t} onRules={(sport) => setOpen({ rules: sport })} onClose={() => setOpen(null)} />}
-    </div>
+    </>
   );
 }

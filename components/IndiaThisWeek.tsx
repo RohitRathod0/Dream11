@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useSyncExternalStore } from "react";
 import { thisWeek } from "@/lib/live/events";
 import { indiaEvents, type IndiaEvent } from "@/lib/schema";
 
@@ -27,12 +27,19 @@ function Card({ event, on }: { event: IndiaEvent; on: boolean }) {
 }
 
 // India this week: events in sports with no free live feed, on now first, then coming up.
+// "Now" is read in the browser only: the page is prerendered, so a server date would go stale.
+// The day only matters, so one read per mount is enough (no subscription).
+const noop = () => () => {};
+const browserNow = () => new Date().toISOString().slice(0, 13); // stable within the hour
+const serverNow = () => null;
+
 export default function IndiaThisWeek() {
-  const [now] = useState(() => new Date());
-  const { on, upcoming } = thisWeek(indiaEvents, now);
+  const hour = useSyncExternalStore(noop, browserNow, serverNow);
+  if (!hour) return null;
+  const { on, upcoming } = thisWeek(indiaEvents, new Date(`${hour}:00:00Z`));
   if (on.length + upcoming.length === 0) return null;
   return (
-    <section className="mt-7" aria-label="India this week">
+    <section aria-label="India this week">
       <h2 className="mb-1 font-display text-xl font-bold tracking-wide">INDIA THIS WEEK</h2>
       <p className="mb-3 text-xs text-muted">Live scores for these sports aren&apos;t available from a free feed; tap through for official results.</p>
       <div className="space-y-2.5">
