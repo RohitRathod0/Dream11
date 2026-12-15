@@ -7,6 +7,7 @@ import sportsJson from "../data/sports_rules.json";
 import whatsNeededJson from "../data/ai/whats_needed.json";
 import catchUpJson from "../data/ai/catch_up.json";
 import rulesJson from "../data/ai/rules.json";
+import indiaEventsJson from "../data/india_events.json";
 
 // One or more https URLs separated by " ; ".
 export const Source = z
@@ -105,6 +106,22 @@ export const MedalFinal = z.object({
   afterWindow: z.array(z.object({ name: z.string(), result: Result, source: Source })),
 });
 
+// "India this week": events in sports with no free live feed. Dates are IST calendar days.
+const IsoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "must be YYYY-MM-DD");
+export const IndiaEvent = z
+  .object({
+    id: z.string().min(1),
+    name: z.string().min(1),
+    sport: z.string().min(1),
+    location: z.string().min(1),
+    startDate: IsoDate,
+    endDate: IsoDate,
+    officialUrl: z.string().regex(/^https:\/\/\S+$/),
+    source: Source,
+  })
+  .refine((e) => e.startDate <= e.endDate, "startDate must not be after endDate");
+export type IndiaEvent = z.infer<typeof IndiaEvent>;
+
 // ---------- Precomputed AI output (data/ai/*.json, written by scripts/precompute.ts) ----------
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -144,3 +161,4 @@ export const sports: Sport[] = z.array(Sport).parse(sportsJson);
 export const aiWhatsNeeded = WhatsNeededFile.parse(whatsNeededJson).entries;
 export const aiCatchUp = CatchUpFile.parse(catchUpJson).entries;
 export const aiRules = RulesFile.parse(rulesJson).entries;
+export const indiaEvents: IndiaEvent[] = z.array(IndiaEvent).parse(indiaEventsJson);

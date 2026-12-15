@@ -1,0 +1,52 @@
+[
+  {
+    "id": "asian-youth-archery-2026",
+    "name": "Asian Youth Archery Championships",
+    "sport": "Archery",
+    "location": "Khorfakkan, Sharjah, UAE",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-22",
+    "officialUrl": "https://www.worldarchery.sport/competition/31278/2026-asian-youth-archery-championships",
+    "source": "https://www.worldarchery.sport/news/202748/preview-sharjah-hosts-second-asian-youth-archery-championships"
+  },
+  {
+    "id": "world-squash-teams-2026",
+    "name": "World Squash Team Championships",
+    "sport": "Squash",
+    "location": "Cheongju, South Korea",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-19",
+    "officialUrl": "https://www.2026wstc.com/?lang=EN",
+    "source": "https://2026wstc.com/page/overview/about.php?lang=EN"
+  },
+  {
+    "id": "iwf-qualifier-1-2026",
+    "name": "IWF Qualifier I (LA 2028 Olympic qualifying)",
+    "sport": "Weightlifting",
+    "location": "Doha, Qatar",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-16",
+    "officialUrl": "https://iwf.sport/2026/12/07/doha-welcomes-the-world-as-iwf-qualifier-i-officially-opens/",
+    "source": "https://iwf.sport/wp-content/uploads/downloads/2026/12/IWF-Qualifier-I_START-BOOK-v1.2.pdf"
+  },
+  {
+    "id": "khelo-india-youth-games-2026",
+    "name": "Khelo India Youth Games",
+    "sport": "Multi-sport",
+    "location": "Telangana (Hyderabad and five other cities)",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-22",
+    "officialUrl": "https://www.kheloindia.gov.in/media/news-and-updates",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347383&lang=1&reg=3"
+  },
+  {
+    "id": "prime-volleyball-league-s5",
+    "name": "Prime Volleyball League, Season 5",
+    "sport": "Volleyball",
+    "location": "Ahmedabad, India",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-23",
+    "officialUrl": "https://www.primevolleyballleague.com/schedule",
+    "source": "https://www.primevolleyballleague.com/schedule"
+  }
+]

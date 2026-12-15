@@ -20,6 +20,10 @@ No Games is running at the moment, so the app replays **India's final competitio
 
 A result never appears before its event ends in replay time. This applies to the medal table, feed, AI text and Ask context alike.
 
+## India this week
+
+The Live tab lists India's events in sports with no free live-score feed: archery, squash, weightlifting, the Khelo India Youth Games and the Prime Volleyball League. Each one's dates, place and official results link are in `data/india_events.json`, checked against an official source (`source`). `lib/live/events.ts` marks each event as on now, coming up or ended by IST date, and the cards link out to the official live results.
+
 ## Run it
 
 Requires Node 26.14+ (see `.nvmrc`). No database, no login, no Python.
