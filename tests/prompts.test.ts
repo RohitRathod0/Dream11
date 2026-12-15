@@ -59,6 +59,13 @@ describe("rulesTask", () => {
 });
 
 describe("askTask", () => {
+  it("lets Ask reason from the data (arithmetic, how a sport is scored) without adding facts", () => {
+    const system = askTask("How many points did Malaysia need?", askContext(ist("17:41"))).prompt.system;
+    expect(system).toMatch(/simple arithmetic/);
+    expect(system).toMatch(/Never add facts about athletes, matches or results that are not in the data/);
+    expect(system).toMatch(/truly can't be worked out/);
+  });
+
   it("tells the model to explain missing live scores instead of a bare \"no data\"", () => {
     expect(askTask("Scores?", askContext(ist("05:00"))).prompt.system).toMatch(/live scores for it aren't in the app, that its result will appear once it ends/);
   });
